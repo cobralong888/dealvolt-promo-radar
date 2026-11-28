@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T07:49:14Z",
+  "generated_at": "2026-11-28T20:02:00Z",
   "meta": {
     "brand": "DealVolt",
     "tagline": "Real prices and real promo entries for home appliance and consumer electronics brands",
@@ -214,7 +214,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0082/3666/2902/files/S7_Max_Ultra_B.jpg?v=1757915973",
       "price": 399.99,
       "currency": "USD",
-      "availability": "InStock",
+      "availability": "OutOfStock",
       "source_url": "https://us.roborock.com/products.json?limit=250",
       "source_kind": "products_json",
       "compare_at": 1299.99,
@@ -429,21 +429,6 @@
       "source_kind": "products_json",
       "compare_at": 49.99,
       "discount_pct": 50
-    },
-    {
-      "id": "xtool-lightning-deal-xtool-f1-ultra-20w-fiber-diode-dual-laser-engraver-test-noi",
-      "brand_slug": "xtool",
-      "brand_name": "xTool",
-      "title": "Lightning Deal | xTool F1 Ultra 20W Fiber & Diode Dual Laser Engraver - F1 Ultra Standalone",
-      "url": "https://www.xtool.com/products/lightning-deal-xtool-f1-ultra-20w-fiber-diode-dual-laser-engraver-test-noindex",
-      "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/mk-baidituyingyong_au_pc_en-f1ultra-whitebackground_5144-593.webp?v=1747646544",
-      "price": 1999.0,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://www.xtool.com/products.json?limit=250",
-      "source_kind": "products_json",
-      "compare_at": 3599.0,
-      "discount_pct": 44
     },
     {
       "id": "momcozy-momcozy-6-in-1-fast-baby-bottle-warmer-43177428779206",
@@ -692,6 +677,21 @@
       "title": "2lb Candle Making Kit with Wax Melter - 10lb Soy Candle Wax",
       "url": "https://www.xtool.com/products/material-2lb-candle-making-kit-with-wax-melter",
       "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/01_533ad297-3a32-4590-b1bb-31491b4d496a.png?v=1790215350",
+      "price": 37.09,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://www.xtool.com/products.json?limit=250",
+      "source_kind": "products_json",
+      "compare_at": 52.99,
+      "discount_pct": 30
+    },
+    {
+      "id": "xtool-material-black-walnut-award-plaque-with-emblem-50660416815343",
+      "brand_slug": "xtool",
+      "brand_name": "xTool",
+      "title": "Black Walnut Award Plaque with Emblem - Default Title",
+      "url": "https://www.xtool.com/products/material-black-walnut-award-plaque-with-emblem",
+      "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/black-walnut-award-plaque-with-emblem-04.webp?v=1788517313",
       "price": 37.09,
       "currency": "USD",
       "availability": "InStock",
