@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T20:02:00Z",
+  "generated_at": "2026-11-29T07:28:09Z",
   "meta": {
     "brand": "DealVolt",
     "tagline": "Real prices and real promo entries for home appliance and consumer electronics brands",
@@ -1518,7 +1518,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0082/3666/2902/files/bundle.jpg?v=1794895071",
       "price": 51.0,
       "currency": "USD",
-      "availability": "InStock",
+      "availability": "OutOfStock",
       "source_url": "https://us.roborock.com/products.json?limit=250",
       "source_kind": "products_json"
     },
