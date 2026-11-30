@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:31:36Z",
+  "generated_at": "2026-11-30T08:22:46Z",
   "meta": {
     "brand": "DealVolt",
     "tagline": "Real prices and real promo entries for home appliance and consumer electronics brands",
@@ -431,6 +431,21 @@
       "discount_pct": 50
     },
     {
+      "id": "xtool-lightning-deal-xtool-f1-ultra-20w-fiber-diode-dual-laser-engraver-test-noi",
+      "brand_slug": "xtool",
+      "brand_name": "xTool",
+      "title": "Lightning Deal | xTool F1 Ultra 20W Fiber & Diode Dual Laser Engraver - F1 Ultra Standalone",
+      "url": "https://www.xtool.com/products/lightning-deal-xtool-f1-ultra-20w-fiber-diode-dual-laser-engraver-test-noindex",
+      "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/mk-baidituyingyong_au_pc_en-f1ultra-whitebackground_5144-593.webp?v=1747646544",
+      "price": 1999.0,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://www.xtool.com/products.json?limit=250",
+      "source_kind": "products_json",
+      "compare_at": 3599.0,
+      "discount_pct": 44
+    },
+    {
       "id": "momcozy-momcozy-6-in-1-fast-baby-bottle-warmer-43177428779206",
       "brand_slug": "momcozy",
       "brand_name": "Momcozy",
@@ -677,21 +692,6 @@
       "title": "2lb Candle Making Kit with Wax Melter - 10lb Soy Candle Wax",
       "url": "https://www.xtool.com/products/material-2lb-candle-making-kit-with-wax-melter",
       "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/01_533ad297-3a32-4590-b1bb-31491b4d496a.png?v=1790215350",
-      "price": 37.09,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://www.xtool.com/products.json?limit=250",
-      "source_kind": "products_json",
-      "compare_at": 52.99,
-      "discount_pct": 30
-    },
-    {
-      "id": "xtool-material-black-walnut-award-plaque-with-emblem-50660416815343",
-      "brand_slug": "xtool",
-      "brand_name": "xTool",
-      "title": "Black Walnut Award Plaque with Emblem - Default Title",
-      "url": "https://www.xtool.com/products/material-black-walnut-award-plaque-with-emblem",
-      "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/black-walnut-award-plaque-with-emblem-04.webp?v=1788517313",
       "price": 37.09,
       "currency": "USD",
       "availability": "InStock",
@@ -1518,7 +1518,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0082/3666/2902/files/bundle.jpg?v=1794895071",
       "price": 51.0,
       "currency": "USD",
-      "availability": "OutOfStock",
+      "availability": "InStock",
       "source_url": "https://us.roborock.com/products.json?limit=250",
       "source_kind": "products_json"
     },
@@ -1531,7 +1531,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0082/3666/2902/files/QrevoSProbundle.png?v=1793870693",
       "price": 476.98,
       "currency": "USD",
-      "availability": "InStock",
+      "availability": "OutOfStock",
       "source_url": "https://us.roborock.com/products.json?limit=250",
       "source_kind": "products_json"
     },
@@ -1544,7 +1544,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0082/3666/2902/files/saros20bundle.png?v=1793875275",
       "price": 1025.98,
       "currency": "USD",
-      "availability": "InStock",
+      "availability": "OutOfStock",
       "source_url": "https://us.roborock.com/products.json?limit=250",
       "source_kind": "products_json"
     },
@@ -1557,7 +1557,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0082/3666/2902/files/Q10S5_bundle_575c097f-b2a3-416d-848a-341613d8c1ec.png?v=1793877117",
       "price": 341.98,
       "currency": "USD",
-      "availability": "InStock",
+      "availability": "OutOfStock",
       "source_url": "https://us.roborock.com/products.json?limit=250",
       "source_kind": "products_json"
     },
@@ -1663,6 +1663,19 @@
       "currency": "USD",
       "availability": "OutOfStock",
       "source_url": "https://us.roborock.com/products.json?limit=250",
+      "source_kind": "products_json"
+    },
+    {
+      "id": "xtool-1-8-pastel-barbie-pink-acrylic-sheet-plexiglass-3pcs-copy-46408307245295",
+      "brand_slug": "xtool",
+      "brand_name": "xTool",
+      "title": "1/8\" Pastel Barbie Pink Acrylic Sheet (3pcs) - Default Title",
+      "url": "https://www.xtool.com/products/1-8-pastel-barbie-pink-acrylic-sheet-plexiglass-3pcs-copy",
+      "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/P5020143_5ddf73d5-88e7-42be-9820-c8ff5fe1ad1c.jpg?v=1697530724",
+      "price": 29.99,
+      "currency": "USD",
+      "availability": "OutOfStock",
+      "source_url": "https://www.xtool.com/products.json?limit=250",
       "source_kind": "products_json"
     },
     {
@@ -1803,19 +1816,6 @@
       "url": "https://www.xtool.com/products/motion-control-board",
       "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/img_v3_0217i_ffa6a727-eeaa-4e18-b654-3bc4c5f5ff7g.png?v=1795403298",
       "price": 135.16,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://www.xtool.com/products.json?limit=250",
-      "source_kind": "products_json"
-    },
-    {
-      "id": "xtool-cutting-module-51621383667951",
-      "brand_slug": "xtool",
-      "brand_name": "xTool",
-      "title": "Cutting module - Default Title",
-      "url": "https://www.xtool.com/products/cutting-module",
-      "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/img_v3_0217i_3a2788b0-403a-4b4b-bf0d-55df08fe951g.png?v=1795403182",
-      "price": 33.16,
       "currency": "USD",
       "availability": "InStock",
       "source_url": "https://www.xtool.com/products.json?limit=250",
@@ -2046,7 +2046,7 @@
       "id": "cozyla-calendar-max-go-47407910387961",
       "brand_slug": "cozyla",
       "brand_name": "Cozyla",
-      "title": "55\" Cozyla Calendar Max Go - 4K UHD",
+      "title": "55\" Cozyla Calendar Max Go - 55\" / 4K UHD",
       "url": "https://www.cozyla.com/products/calendar-max-go",
       "image": "https://cdn.shopify.com/s/files/1/0657/4958/2073/files/Calendar_Max_Go_01.jpg?v=1772787654",
       "price": 2499.99,
