@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T20:51:02Z",
+  "generated_at": "2026-12-05T07:46:16Z",
   "meta": {
     "brand": "DealVolt",
     "tagline": "Real prices and real promo entries for home appliance and consumer electronics brands",
@@ -1802,7 +1802,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/adbd64503fcd5abaff264259d2f44cad_fb2b901e-e89a-4fad-9357-63126a3cf632.png?v=1784874420",
       "price": 19.9,
       "currency": "USD",
-      "availability": "InStock",
+      "availability": "OutOfStock",
       "source_url": "https://www.xtool.com/products.json?limit=250",
       "source_kind": "products_json"
     },
