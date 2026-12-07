@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T20:31:24Z",
+  "generated_at": "2026-12-07T08:12:03Z",
   "meta": {
     "brand": "DealVolt",
     "tagline": "Real prices and real promo entries for home appliance and consumer electronics brands",
@@ -185,7 +185,7 @@
           "label": "Exclusive Discount"
         }
       ],
-      "deal_count": 1,
+      "deal_count": 2,
       "product_count": 12
     }
   ],
@@ -249,21 +249,6 @@
       "source_kind": "products_json",
       "compare_at": 1399.99,
       "discount_pct": 66
-    },
-    {
-      "id": "roborock-roborock-saros-z70-42153743188086",
-      "brand_slug": "roborock",
-      "brand_name": "Roborock",
-      "title": "Roborock Saros Z70 Robot Vacuum with OmniGrip™ Mechanical Arm - Black",
-      "url": "https://us.roborock.com/products/roborock-saros-z70",
-      "image": "https://cdn.shopify.com/s/files/1/0082/3666/2902/files/Z70_B_Set_ffd70f58-2474-48d6-bc96-642049b0ba2a.jpg?v=1757914634",
-      "price": 949.99,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://us.roborock.com/products.json?limit=250",
-      "source_kind": "products_json",
-      "compare_at": 2599.99,
-      "discount_pct": 63
     },
     {
       "id": "roborock-certified-refurbished-90-new-roborock-qrevo-edge-robot-vacuum-with-mult",
@@ -354,6 +339,21 @@
       "source_kind": "products_json",
       "compare_at": 999.99,
       "discount_pct": 60
+    },
+    {
+      "id": "roborock-roborock-saros-z70-42153743188086",
+      "brand_slug": "roborock",
+      "brand_name": "Roborock",
+      "title": "Roborock Saros Z70 Robot Vacuum with OmniGrip™ Mechanical Arm - Black",
+      "url": "https://us.roborock.com/products/roborock-saros-z70",
+      "image": "https://cdn.shopify.com/s/files/1/0082/3666/2902/files/Z70_B_Set_ffd70f58-2474-48d6-bc96-642049b0ba2a.jpg?v=1757914634",
+      "price": 1099.99,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://us.roborock.com/products.json?limit=250",
+      "source_kind": "products_json",
+      "compare_at": 2599.99,
+      "discount_pct": 58
     },
     {
       "id": "momcozy-momcozy-seamless-tummy-shapewear-panties-postpartum-daily-dress-44782073",
@@ -533,6 +533,21 @@
       "source_url": "https://momcozy.com/products.json?limit=250",
       "source_kind": "products_json",
       "compare_at": 59.99,
+      "discount_pct": 33
+    },
+    {
+      "id": "momcozy-momcozy-seamless-sleep-bra-wireless-stretchy-soft-44761777012934",
+      "brand_slug": "momcozy",
+      "brand_name": "Momcozy",
+      "title": "Momcozy Seamless Sleep Bra - Wireless, Stretchy & Soft - Huckleberry / XXL",
+      "url": "https://momcozy.com/products/momcozy-seamless-sleep-bra-wireless-stretchy-soft",
+      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/1_9f28b77d-ff36-4c4b-8f5b-04d0a78a7819.jpg?v=1752715315",
+      "price": 19.99,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://momcozy.com/products.json?limit=250",
+      "source_kind": "products_json",
+      "compare_at": 29.99,
       "discount_pct": 33
     },
     {
@@ -716,21 +731,6 @@
       "discount_pct": 18
     },
     {
-      "id": "momcozy-playard-2-in-1-electric-baby-swing-bundle-47266340962502",
-      "brand_slug": "momcozy",
-      "brand_name": "Momcozy",
-      "title": "Momcozy One-Click Foldable Playard & 2-in-1 Electric Baby Swing Bundle - Default Title",
-      "url": "https://momcozy.com/products/playard-2-in-1-electric-baby-swing-bundle",
-      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/Playard_Baby_Swing_2.0.webp?v=1793860672",
-      "price": 377.98,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://momcozy.com/products.json?limit=250",
-      "source_kind": "products_json",
-      "compare_at": 459.98,
-      "discount_pct": 18
-    },
-    {
       "id": "momcozy-momcozy-planet-cat-diaper-pail-48636209201350",
       "brand_slug": "momcozy",
       "brand_name": "Momcozy",
@@ -789,14 +789,29 @@
       "source_kind": "products_json",
       "compare_at": 349.99,
       "discount_pct": 6
+    },
+    {
+      "id": "cozyla-calendar-plus-3-48629494186233",
+      "brand_slug": "cozyla",
+      "brand_name": "Cozyla",
+      "title": "Calendar Plus 3 - 24\" QHD / Device + 30-Day Free Trial Membership",
+      "url": "https://www.cozyla.com/products/calendar-plus-3",
+      "image": "https://cdn.shopify.com/s/files/1/0657/4958/2073/files/24_plus_3_Main1_V2_mb.webp?v=1787048505",
+      "price": 779.99,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://www.cozyla.com/products.json?limit=250",
+      "source_kind": "products_json",
+      "compare_at": 799.99,
+      "discount_pct": 3
     }
   ],
   "products": [
     {
-      "id": "momcozy-momcozy-portable-stroller-fan-copy-49779067257030",
+      "id": "momcozy-momcozy-portable-stroller-fan-copy-49779067289798",
       "brand_slug": "momcozy",
       "brand_name": "Momcozy",
-      "title": "Momcozy Portable Stroller Fan (Member-Stock: 50) - Black",
+      "title": "Momcozy Portable Stroller Fan (Member-Stock: 100) - Green",
       "url": "https://momcozy.com/products/momcozy-portable-stroller-fan-copy",
       "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/82dfff8e3769971242459ed7d5e5e9cb.png?v=1779354383",
       "price": 29.99,
@@ -1508,19 +1523,6 @@
       "source_kind": "products_json"
     },
     {
-      "id": "roborock-roborock-f25-ultra-steam-gen-2-48953785483382",
-      "brand_slug": "roborock",
-      "brand_name": "Roborock",
-      "title": "Roborock F25 Ultra Steam Gen 2 – Steam Wet-Dry Vacuum with Turbo Steam & Robotic Arm - Default Title",
-      "url": "https://us.roborock.com/products/roborock-f25-ultra-steam-gen-2",
-      "image": "https://cdn.shopify.com/s/files/1/0082/3666/2902/files/01_46be15e3-36bf-4062-8716-445637e7cacb.jpg?v=1791443701",
-      "price": 799.99,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://us.roborock.com/products.json?limit=250",
-      "source_kind": "products_json"
-    },
-    {
       "id": "roborock-roborock-accessories-pack-for-saros-10-42226657362038",
       "brand_slug": "roborock",
       "brand_name": "Roborock",
@@ -1530,6 +1532,19 @@
       "price": 99.0,
       "currency": "USD",
       "availability": "OutOfStock",
+      "source_url": "https://us.roborock.com/products.json?limit=250",
+      "source_kind": "products_json"
+    },
+    {
+      "id": "roborock-roborock-saros-20-flow-44181001338998",
+      "brand_slug": "roborock",
+      "brand_name": "Roborock",
+      "title": "Roborock Saros 20 Flow - SpiraFlow™ 2.0 Pressurized Self-Cleaning System - Default Title",
+      "url": "https://us.roborock.com/products/roborock-saros-20-flow",
+      "image": "https://cdn.shopify.com/s/files/1/0082/3666/2902/files/Set_Beryl_S_B.png?v=1790045685",
+      "price": 1699.99,
+      "currency": "USD",
+      "availability": "InStock",
       "source_url": "https://us.roborock.com/products.json?limit=250",
       "source_kind": "products_json"
     },
@@ -1586,19 +1601,6 @@
       "source_kind": "products_json"
     },
     {
-      "id": "roborock-roborock-f25-gt-gen-2-43918233632886",
-      "brand_slug": "roborock",
-      "brand_name": "Roborock",
-      "title": "Rockrobo F25 GT Gen 2 Smart Wet & Dry Vacuum with Zero-Tangle Cleaning - Default Title",
-      "url": "https://us.roborock.com/products/roborock-f25-gt-gen-2",
-      "image": "https://cdn.shopify.com/s/files/1/0082/3666/2902/files/4-1_c42e76c2-feda-48c5-81b9-7ba84cec81c7.jpg?v=1785232412",
-      "price": 299.99,
-      "currency": "USD",
-      "availability": "OutOfStock",
-      "source_url": "https://us.roborock.com/products.json?limit=250",
-      "source_kind": "products_json"
-    },
-    {
       "id": "roborock-roborock-qrevo-2-pro-1-43890947326070",
       "brand_slug": "roborock",
       "brand_name": "Roborock",
@@ -1645,6 +1647,19 @@
       "url": "https://us.roborock.com/products/roborock-qrevo-edge-2-robot-vacuum",
       "image": "https://cdn.shopify.com/s/files/1/0082/3666/2902/files/Roborock_Qrevo_Edge_2.jpg?v=1776826094",
       "price": 1299.99,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://us.roborock.com/products.json?limit=250",
+      "source_kind": "products_json"
+    },
+    {
+      "id": "roborock-roborock-qrevo-s-pro-robot-vacuum-43252617969782",
+      "brand_slug": "roborock",
+      "brand_name": "Roborock",
+      "title": "Roborock Qrevo S Pro Robot Vacuum and Mop - 18,500 Pa Suction & Multifunctional Dock - Black",
+      "url": "https://us.roborock.com/products/roborock-qrevo-s-pro-robot-vacuum",
+      "image": "https://cdn.shopify.com/s/files/1/0082/3666/2902/files/Roborock_Qrevo_Edge_2_Robot_Vacuum.jpg?v=1776825130",
+      "price": 699.99,
       "currency": "USD",
       "availability": "InStock",
       "source_url": "https://us.roborock.com/products.json?limit=250",
@@ -1937,19 +1952,6 @@
       "source_kind": "products_json"
     },
     {
-      "id": "cozyla-calendar-plus-3-48629494186233",
-      "brand_slug": "cozyla",
-      "brand_name": "Cozyla",
-      "title": "Calendar Plus 3 - 24\" QHD / Device + 30-Day Free Trial Membership",
-      "url": "https://www.cozyla.com/products/calendar-plus-3",
-      "image": "https://cdn.shopify.com/s/files/1/0657/4958/2073/files/24_plus_3_Main1_V2_mb.webp?v=1787048505",
-      "price": 799.99,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://www.cozyla.com/products.json?limit=250",
-      "source_kind": "products_json"
-    },
-    {
       "id": "cozyla-calendar-neo-24-48785580327161",
       "brand_slug": "cozyla",
       "brand_name": "Cozyla",
@@ -2035,6 +2037,19 @@
       "url": "https://www.cozyla.com/products/calendar-max-go",
       "image": "https://cdn.shopify.com/s/files/1/0657/4958/2073/files/Calendar_Max_Go_01.jpg?v=1772787654",
       "price": 2499.99,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://www.cozyla.com/products.json?limit=250",
+      "source_kind": "products_json"
+    },
+    {
+      "id": "cozyla-pro-wifi-digital-picture-frame-hd-touchscreen-digital-photo-frame-4385056",
+      "brand_slug": "cozyla",
+      "brand_name": "Cozyla",
+      "title": "Cozyla Frame 17 - 17\" / Black With White Mat / 4:3",
+      "url": "https://www.cozyla.com/products/pro-wifi-digital-picture-frame-hd-touchscreen-digital-photo-frame",
+      "image": "https://cdn.shopify.com/s/files/1/0657/4958/2073/files/Cozyla_digital_picture_frame_43ac6dc2-fb9f-4ef9-96ba-71d8c4f03175.webp?v=1793583986",
+      "price": 269.99,
       "currency": "USD",
       "availability": "InStock",
       "source_url": "https://www.cozyla.com/products.json?limit=250",
