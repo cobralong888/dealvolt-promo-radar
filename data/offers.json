@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T08:12:03Z",
+  "generated_at": "2026-12-08T02:00:04Z",
   "meta": {
     "brand": "DealVolt",
     "tagline": "Real prices and real promo entries for home appliance and consumer electronics brands",
@@ -185,7 +185,7 @@
           "label": "Exclusive Discount"
         }
       ],
-      "deal_count": 2,
+      "deal_count": 1,
       "product_count": 12
     }
   ],
@@ -401,6 +401,21 @@
       "discount_pct": 56
     },
     {
+      "id": "momcozy-day-night-wireless-full-coverage-everyday-bra-43736796201158",
+      "brand_slug": "momcozy",
+      "brand_name": "Momcozy",
+      "title": "Day&Night - Momcozy Wireless Full-Coverage Everyday Bra - Oyster Pink / S",
+      "url": "https://momcozy.com/products/day-night-wireless-full-coverage-everyday-bra",
+      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/EB007.jpg?v=1716970571",
+      "price": 19.99,
+      "currency": "USD",
+      "availability": "OutOfStock",
+      "source_url": "https://momcozy.com/products.json?limit=250",
+      "source_kind": "products_json",
+      "compare_at": 39.99,
+      "discount_pct": 50
+    },
+    {
       "id": "xtool-buy-3-get-2-free-irregular-round-glass-coaster-2pcs-per-set-51077103354095",
       "brand_slug": "xtool",
       "brand_name": "xTool",
@@ -581,6 +596,36 @@
       "discount_pct": 30
     },
     {
+      "id": "momcozy-momcozy-coolfit-nursing-bra-ultra-stretch-45575769915590",
+      "brand_slug": "momcozy",
+      "brand_name": "Momcozy",
+      "title": "Momcozy CoolFit Nursing Bra - Ultra Stretch - Black / S",
+      "url": "https://momcozy.com/products/momcozy-coolfit-nursing-bra-ultra-stretch",
+      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/8ee163965c752b4df31d594396825cee.png?v=1772251903",
+      "price": 34.99,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://momcozy.com/products.json?limit=250",
+      "source_kind": "products_json",
+      "compare_at": 49.99,
+      "discount_pct": 30
+    },
+    {
+      "id": "momcozy-function-u-liquid-spandex-printed-nursing-bra-43232995573958",
+      "brand_slug": "momcozy",
+      "brand_name": "Momcozy",
+      "title": "Function - Momcozy U Liquid Spandex Printed Nursing Bra with Performax™ Technology - Oyster Pink / M",
+      "url": "https://momcozy.com/products/function-u-liquid-spandex-printed-nursing-bra",
+      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/9_96077aff-d4cf-4644-9dae-5c2e1a0dd681.jpg?v=1779352320",
+      "price": 27.99,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://momcozy.com/products.json?limit=250",
+      "source_kind": "products_json",
+      "compare_at": 39.99,
+      "discount_pct": 30
+    },
+    {
       "id": "xtool-material-xtool-selected-mdf-sublimation-keychain-25pcs-50587676639471",
       "brand_slug": "xtool",
       "brand_name": "xTool",
@@ -701,51 +746,6 @@
       "discount_pct": 20
     },
     {
-      "id": "momcozy-m5-massager-bundle-double-m5-wearable-breast-pump-and-double-breast-mass",
-      "brand_slug": "momcozy",
-      "brand_name": "Momcozy",
-      "title": "M5 Smart Heat Massager Bundle: Double M5 Smart Breast Pump and Double Breast Massager - Quill Grey",
-      "url": "https://momcozy.com/products/m5-massager-bundle-double-m5-wearable-breast-pump-and-double-breast-massager",
-      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/M5_GREY_MASSAGER.jpg?v=1779351869",
-      "price": 209.99,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://momcozy.com/products.json?limit=250",
-      "source_kind": "products_json",
-      "compare_at": 257.99,
-      "discount_pct": 19
-    },
-    {
-      "id": "momcozy-baby-playard-bundles-47396314480838",
-      "brand_slug": "momcozy",
-      "brand_name": "Momcozy",
-      "title": "Momcozy Baby Playard Bundles - Playard+2-in-1 Electric Baby Swing",
-      "url": "https://momcozy.com/products/baby-playard-bundles",
-      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/Playard_Baby_Swing_2.0.jpg?v=1789640352",
-      "price": 377.98,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://momcozy.com/products.json?limit=250",
-      "source_kind": "products_json",
-      "compare_at": 459.98,
-      "discount_pct": 18
-    },
-    {
-      "id": "momcozy-momcozy-planet-cat-diaper-pail-48636209201350",
-      "brand_slug": "momcozy",
-      "brand_name": "Momcozy",
-      "title": "Momcozy Triple-Seal Diaper Pail (Planet Cat Special-Edition) - Planet Cat Pail",
-      "url": "https://momcozy.com/products/momcozy-planet-cat-diaper-pail",
-      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/1_a624760a-f740-4a92-9e08-bced93949ff5.jpg?v=1793963637",
-      "price": 81.99,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://momcozy.com/products.json?limit=250",
-      "source_kind": "products_json",
-      "compare_at": 99.99,
-      "discount_pct": 18
-    },
-    {
       "id": "ringconn-ringconn-gen-3-gift-card-49025780515124",
       "brand_slug": "ringconn",
       "brand_name": "RingConn",
@@ -789,21 +789,6 @@
       "source_kind": "products_json",
       "compare_at": 349.99,
       "discount_pct": 6
-    },
-    {
-      "id": "cozyla-calendar-plus-3-48629494186233",
-      "brand_slug": "cozyla",
-      "brand_name": "Cozyla",
-      "title": "Calendar Plus 3 - 24\" QHD / Device + 30-Day Free Trial Membership",
-      "url": "https://www.cozyla.com/products/calendar-plus-3",
-      "image": "https://cdn.shopify.com/s/files/1/0657/4958/2073/files/24_plus_3_Main1_V2_mb.webp?v=1787048505",
-      "price": 779.99,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://www.cozyla.com/products.json?limit=250",
-      "source_kind": "products_json",
-      "compare_at": 799.99,
-      "discount_pct": 3
     }
   ],
   "products": [
@@ -1666,6 +1651,19 @@
       "source_kind": "products_json"
     },
     {
+      "id": "xtool-square-rock-coaster-jig-file-45620914618607",
+      "brand_slug": "xtool",
+      "brand_name": "xTool",
+      "title": "Square Rock Coaster JIG File - Default Title",
+      "url": "https://www.xtool.com/products/square-rock-coaster-jig-file",
+      "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/6_a0deba10-f40c-4b71-a25e-744b9ab08540.webp?v=1721370994",
+      "price": 0.99,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://www.xtool.com/products.json?limit=250",
+      "source_kind": "products_json"
+    },
+    {
       "id": "xtool-material-christmas-stitch-ornament-pack-51748647665903",
       "brand_slug": "xtool",
       "brand_name": "xTool",
@@ -1809,19 +1807,6 @@
       "source_kind": "products_json"
     },
     {
-      "id": "xtool-m2-adapter-kit-for-ra3-50228942733551",
-      "brand_slug": "xtool",
-      "brand_name": "xTool",
-      "title": "M2 Adapter Kit for RA3 - Default Title",
-      "url": "https://www.xtool.com/products/m2-adapter-kit-for-ra3",
-      "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/adbd64503fcd5abaff264259d2f44cad_fb2b901e-e89a-4fad-9357-63126a3cf632.png?v=1784874420",
-      "price": 19.9,
-      "currency": "USD",
-      "availability": "OutOfStock",
-      "source_url": "https://www.xtool.com/products.json?limit=250",
-      "source_kind": "products_json"
-    },
-    {
       "id": "ringconn-the-one-ring-49358754251060",
       "brand_slug": "ringconn",
       "brand_name": "RingConn",
@@ -1952,6 +1937,19 @@
       "source_kind": "products_json"
     },
     {
+      "id": "cozyla-calendar-plus-3-48629494186233",
+      "brand_slug": "cozyla",
+      "brand_name": "Cozyla",
+      "title": "Calendar Plus 3 - 24\" QHD / Device + 30-Day Free Trial Membership",
+      "url": "https://www.cozyla.com/products/calendar-plus-3",
+      "image": "https://cdn.shopify.com/s/files/1/0657/4958/2073/files/24_plus_3_Main1_V2_mb.webp?v=1787048505",
+      "price": 799.99,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://www.cozyla.com/products.json?limit=250",
+      "source_kind": "products_json"
+    },
+    {
       "id": "cozyla-calendar-neo-24-48785580327161",
       "brand_slug": "cozyla",
       "brand_name": "Cozyla",
@@ -2037,19 +2035,6 @@
       "url": "https://www.cozyla.com/products/calendar-max-go",
       "image": "https://cdn.shopify.com/s/files/1/0657/4958/2073/files/Calendar_Max_Go_01.jpg?v=1772787654",
       "price": 2499.99,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://www.cozyla.com/products.json?limit=250",
-      "source_kind": "products_json"
-    },
-    {
-      "id": "cozyla-pro-wifi-digital-picture-frame-hd-touchscreen-digital-photo-frame-4385056",
-      "brand_slug": "cozyla",
-      "brand_name": "Cozyla",
-      "title": "Cozyla Frame 17 - 17\" / Black With White Mat / 4:3",
-      "url": "https://www.cozyla.com/products/pro-wifi-digital-picture-frame-hd-touchscreen-digital-photo-frame",
-      "image": "https://cdn.shopify.com/s/files/1/0657/4958/2073/files/Cozyla_digital_picture_frame_43ac6dc2-fb9f-4ef9-96ba-71d8c4f03175.webp?v=1793583986",
-      "price": 269.99,
       "currency": "USD",
       "availability": "InStock",
       "source_url": "https://www.cozyla.com/products.json?limit=250",
