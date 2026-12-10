@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T03:01:31Z",
+  "generated_at": "2026-12-10T22:45:08Z",
   "meta": {
     "brand": "DealVolt",
     "tagline": "Real prices and real promo entries for home appliance and consumer electronics brands",
@@ -371,19 +371,19 @@
       "discount_pct": 58
     },
     {
-      "id": "roborock-roborock-q8-max-plus-robot-vacuum-and-mop-with-auto-empty-dock-40137601",
+      "id": "roborock-roborock-h60-hub-pro-42535966867574",
       "brand_slug": "roborock",
       "brand_name": "Roborock",
-      "title": "Roborock Q8 Max+ Robot Vacuum and Mop with Auto-Empty Dock - Black",
-      "url": "https://us.roborock.com/products/roborock-q8-max-plus-robot-vacuum-and-mop-with-auto-empty-dock",
-      "image": "https://cdn.shopify.com/s/files/1/0082/3666/2902/files/1_b65b83c8-3d82-48bd-9bfc-bd0fa38fedb9.jpg?v=1725032492",
-      "price": 359.99,
+      "title": "Roborock H60 Hub Pro Cordless Stick Vacuum Cleaner - Default Title",
+      "url": "https://us.roborock.com/products/roborock-h60-hub-pro",
+      "image": "https://cdn.shopify.com/s/files/1/0082/3666/2902/files/20251020-133820.jpg?v=1760938733",
+      "price": 149.99,
       "currency": "USD",
       "availability": "OutOfStock",
       "source_url": "https://us.roborock.com/products.json?limit=250",
       "source_kind": "products_json",
-      "compare_at": 819.99,
-      "discount_pct": 56
+      "compare_at": 349.99,
+      "discount_pct": 57
     },
     {
       "id": "xtool-xtool-apparel-printer-plus-cmyk-4-color-ink-set-51520325484783",
@@ -596,21 +596,6 @@
       "discount_pct": 30
     },
     {
-      "id": "xtool-material-2lb-candle-making-kit-with-wax-melter-50798630240495",
-      "brand_slug": "xtool",
-      "brand_name": "xTool",
-      "title": "2lb Candle Making Kit with Wax Melter - 10lb Soy Candle Wax",
-      "url": "https://www.xtool.com/products/material-2lb-candle-making-kit-with-wax-melter",
-      "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/01_533ad297-3a32-4590-b1bb-31491b4d496a.png?v=1790215350",
-      "price": 37.09,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://www.xtool.com/products.json?limit=250",
-      "source_kind": "products_json",
-      "compare_at": 52.99,
-      "discount_pct": 30
-    },
-    {
       "id": "momcozy-momcozy-coolfit-nursing-bra-ultra-stretch-45575769915590",
       "brand_slug": "momcozy",
       "brand_name": "Momcozy",
@@ -638,21 +623,6 @@
       "source_url": "https://momcozy.com/products.json?limit=250",
       "source_kind": "products_json",
       "compare_at": 39.99,
-      "discount_pct": 30
-    },
-    {
-      "id": "xtool-material-xtool-selected-mdf-sublimation-keychain-25pcs-50587676639471",
-      "brand_slug": "xtool",
-      "brand_name": "xTool",
-      "title": "MDF Sublimation Keychain (25pcs) - Round",
-      "url": "https://www.xtool.com/products/material-xtool-selected-mdf-sublimation-keychain-25pcs",
-      "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/1-8x16x24in-rectangular-mdf-sublimation-keychain-_25pcs_-01.webp?v=1787798799",
-      "price": 5.59,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://www.xtool.com/products.json?limit=250",
-      "source_kind": "products_json",
-      "compare_at": 7.99,
       "discount_pct": 30
     },
     {
@@ -699,6 +669,36 @@
       "source_kind": "products_json",
       "compare_at": 229.99,
       "discount_pct": 26
+    },
+    {
+      "id": "xtool-today-at-7pm-xtool-f2-ultra-dual-laser-standalone-test-noindex-47213067403",
+      "brand_slug": "xtool",
+      "brand_name": "xTool",
+      "title": "Lightning Deal | xTool F2 Ultra Dual Laser Engraver Standalone - Default Title",
+      "url": "https://www.xtool.com/products/today-at-7pm-xtool-f2-ultra-dual-laser-standalone-test-noindex",
+      "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/mk-f2ultra_us_pc_f2ultra_595-25304.webp?v=1751441238",
+      "price": 3974.0,
+      "currency": "USD",
+      "availability": "OutOfStock",
+      "source_url": "https://www.xtool.com/products.json?limit=250",
+      "source_kind": "products_json",
+      "compare_at": 5299.0,
+      "discount_pct": 25
+    },
+    {
+      "id": "xtool-today-at-7pm-xtool-m2-20w-deluxe-bundle-51501011304687",
+      "brand_slug": "xtool",
+      "brand_name": "xTool",
+      "title": "Lightning Deal | xTool M2 10W Color Print & Cut Bundle - Default Title",
+      "url": "https://www.xtool.com/products/today-at-7pm-xtool-m2-20w-deluxe-bundle",
+      "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/m2-global_uk.jpg?v=1794449148",
+      "price": 449.0,
+      "currency": "USD",
+      "availability": "OutOfStock",
+      "source_url": "https://www.xtool.com/products.json?limit=250",
+      "source_kind": "products_json",
+      "compare_at": 599.0,
+      "discount_pct": 25
     },
     {
       "id": "ringconn-ringconn-gen-2-48162847129908",
@@ -793,6 +793,45 @@
   ],
   "products": [
     {
+      "id": "momcozy-momcozy-lactation-cookies-2-pack-trial-49928361771206",
+      "brand_slug": "momcozy",
+      "brand_name": "Momcozy",
+      "title": "Momcozy Lactation Cookies（2-Pack Trial） - Default Title",
+      "url": "https://momcozy.com/products/momcozy-lactation-cookies-2-pack-trial",
+      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/09-LactationCookies_83714d63-89e6-4423-9d88-0562b75663b7.webp?v=1794985280",
+      "price": 3.99,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://momcozy.com/products.json?limit=250",
+      "source_kind": "products_json"
+    },
+    {
+      "id": "momcozy-momcozy-laceease-diamond-seamless-nursing-bra-49901839319238",
+      "brand_slug": "momcozy",
+      "brand_name": "Momcozy",
+      "title": "Momcozy LaceEase Diamond Seamless Nursing Bra - Cocoa brown / S (34B/34C/34D)",
+      "url": "https://momcozy.com/products/momcozy-laceease-diamond-seamless-nursing-bra",
+      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/1200_1498_3x_612fbe7d-44a0-47d5-851d-445c9c873c9f.webp?v=1796883789",
+      "price": 49.99,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://momcozy.com/products.json?limit=250",
+      "source_kind": "products_json"
+    },
+    {
+      "id": "momcozy-momcozy-wellness-1-replacement-pack-49926569885894",
+      "brand_slug": "momcozy",
+      "brand_name": "Momcozy",
+      "title": "Momcozy  Wellness 1& Replacement Pack - Default Title",
+      "url": "https://momcozy.com/products/momcozy-wellness-1-replacement-pack",
+      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/20261210-130705.png?v=1796879289",
+      "price": 399.98,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://momcozy.com/products.json?limit=250",
+      "source_kind": "products_json"
+    },
+    {
       "id": "momcozy-momcozy-oxford-fabric-tote-bag-44973696614598",
       "brand_slug": "momcozy",
       "brand_name": "Momcozy",
@@ -861,7 +900,7 @@
       "id": "momcozy-momcozy-laceease-fleur-seamless-nursing-bra-49764842242246",
       "brand_slug": "momcozy",
       "brand_name": "Momcozy",
-      "title": "Momcozy LaceEase Fleur Seamless Nursing Bra - Pearl Beige / S",
+      "title": "Momcozy LaceEase Fleur Seamless Nursing Bra - Pearl Beige / S (34B/34C/34D)",
       "url": "https://momcozy.com/products/momcozy-laceease-fleur-seamless-nursing-bra",
       "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/1200_1498_2x_00c2fa21-a8cf-4dc4-818c-f1a3e84bad89.webp?v=1796199029",
       "price": 49.99,
@@ -910,45 +949,6 @@
       "source_kind": "products_json"
     },
     {
-      "id": "momcozy-momcozy-milk-storage-bottles-narrowneck-48951141171398",
-      "brand_slug": "momcozy",
-      "brand_name": "Momcozy",
-      "title": "Momcozy Breast Milk Storage Bottles--Narrow-Neck - Default Title",
-      "url": "https://momcozy.com/products/momcozy-milk-storage-bottles-narrowneck",
-      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/02_fe2303e5-5b93-467b-ae13-8c6f818e1694.webp?v=1795248100",
-      "price": 26.99,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://momcozy.com/products.json?limit=250",
-      "source_kind": "products_json"
-    },
-    {
-      "id": "momcozy-momcozy-breastfeeding-reusable-nursing-pads-48949660254406",
-      "brand_slug": "momcozy",
-      "brand_name": "Momcozy",
-      "title": "Momcozy Reusable Nursing Pads--3D Pleated - Default Title",
-      "url": "https://momcozy.com/products/momcozy-breastfeeding-reusable-nursing-pads",
-      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/04_88a1fc39-a021-4bca-8241-0f534063a30b.webp?v=1795245942",
-      "price": 16.99,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://momcozy.com/products.json?limit=250",
-      "source_kind": "products_json"
-    },
-    {
-      "id": "momcozy-momcozy-breastfeeding-hydrogel-nursing-pads-48833766817990",
-      "brand_slug": "momcozy",
-      "brand_name": "Momcozy",
-      "title": "Momcozy Hydrogel Nursing Pads--Shea Butter,Instant&4H Cooling Relief - 6pcs",
-      "url": "https://momcozy.com/products/momcozy-breastfeeding-hydrogel-nursing-pads",
-      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/Product_01-3_3x_f7dc13c1-478f-45b7-a412-4dc9d5213978.webp?v=1795244122",
-      "price": 9.99,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://momcozy.com/products.json?limit=250",
-      "source_kind": "products_json"
-    },
-    {
       "id": "anker-anker-lt-b-gt-331-lt-b-gt-usb-c-to-lightning-cable",
       "brand_slug": "anker",
       "brand_name": "Anker",
@@ -957,7 +957,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/A8625011_ND01_V1_4fe4a7c0-fe0a-4ebd-ae6d-022a96174cc5.png?v=1730776038",
       "price": 15.99,
       "currency": "USD",
-      "availability": "https://schema.org/InStock",
+      "availability": "https://schema.org/SoldOut",
       "source_url": "https://www.anker.com/products/a8623",
       "source_kind": "sitemap_products"
     },
@@ -1560,19 +1560,6 @@
       "source_kind": "products_json"
     },
     {
-      "id": "roborock-12th-anniversary-roborock-h60-hub-ultra-cordless-stick-vacuum-cleaner-4",
-      "brand_slug": "roborock",
-      "brand_name": "Roborock",
-      "title": "12th Anniversary-Roborock H60 Hub Ultra Cordless Stick Vacuum Cleaner - Default Title",
-      "url": "https://us.roborock.com/products/12th-anniversary-roborock-h60-hub-ultra-cordless-stick-vacuum-cleaner",
-      "image": "https://cdn.shopify.com/s/files/1/0082/3666/2902/files/H60_Hub_Ultra-US.jpg?v=1757925801",
-      "price": 399.99,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://us.roborock.com/products.json?limit=250",
-      "source_kind": "products_json"
-    },
-    {
       "id": "roborock-roborock-qrevo-edge-3-pro-43974124339318",
       "brand_slug": "roborock",
       "brand_name": "Roborock",
@@ -1651,6 +1638,32 @@
       "source_kind": "products_json"
     },
     {
+      "id": "roborock-roborock-3-packs-disposable-dust-bags-for-h60-hub-ultra-and-h60-hub-pro",
+      "brand_slug": "roborock",
+      "brand_name": "Roborock",
+      "title": "Roborock 12 Packs Disposable Dust Bags for H60 Hub Ultra and H60 Hub Pro Cordless Vacuum Cleaner - Default Title",
+      "url": "https://us.roborock.com/products/roborock-3-packs-disposable-dust-bags-for-h60-hub-ultra-and-h60-hub-pro-cordless-vacuum-cleaner-copy",
+      "image": "https://cdn.shopify.com/s/files/1/0082/3666/2902/files/61Rjvr4FSVL._AC_SL1500.jpg?v=1776235910",
+      "price": 49.99,
+      "currency": "USD",
+      "availability": "OutOfStock",
+      "source_url": "https://us.roborock.com/products.json?limit=250",
+      "source_kind": "products_json"
+    },
+    {
+      "id": "xtool-xtool-o1-omni-printer-printhead-50981567070447",
+      "brand_slug": "xtool",
+      "brand_name": "xTool",
+      "title": "xTool O1 Omni Printer Printhead - 01 UV",
+      "url": "https://www.xtool.com/products/xtool-o1-omni-printer-printhead",
+      "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/mk-a-o1omniprinter_us_pc_37_12188-42656.webp?v=1791644658",
+      "price": 399.0,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://www.xtool.com/products.json?limit=250",
+      "source_kind": "products_json"
+    },
+    {
       "id": "xtool-material-twine-gnome-ornament-pack-with-free-design-file-51814118981871",
       "brand_slug": "xtool",
       "brand_name": "xTool",
@@ -1721,8 +1734,8 @@
       "brand_name": "xTool",
       "title": "A4 DURA Doodle & Print Transfer Paper with C1 Auto Setting (20pcs) - For Light Fabric",
       "url": "https://www.xtool.com/products/material-a4-dura-doodle-print-transfer-paper-with-c1-auto-setting-20pcs",
-      "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/947.png?v=1796381439",
-      "price": 21.99,
+      "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/a4-dura-doodle-print-transfer-paper-for-light-fabric-01.png?v=1796903612",
+      "price": 18.99,
       "currency": "USD",
       "availability": "InStock",
       "source_url": "https://www.xtool.com/products.json?limit=250",
@@ -1788,19 +1801,6 @@
       "url": "https://www.xtool.com/products/material-assorted-colors-thick-glitter-permanent-vinyl-8pcs",
       "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/12-12-assorted-colors-thick-glitter-permanent-vinyl-01.png?v=1795696394",
       "price": 17.99,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://www.xtool.com/products.json?limit=250",
-      "source_kind": "products_json"
-    },
-    {
-      "id": "xtool-material-130g-pearlescent-cardstock-with-c1-auto-setting-15-colors-5163562",
-      "brand_slug": "xtool",
-      "brand_name": "xTool",
-      "title": "130g Pearlescent Cardstock with C1 Auto Setting (15 Colors) - Default Title",
-      "url": "https://www.xtool.com/products/material-130g-pearlescent-cardstock-with-c1-auto-setting-15-colors",
-      "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/12-x12-pearlescent-cardstock-colors-01.png?v=1795694602",
-      "price": 10.99,
       "currency": "USD",
       "availability": "InStock",
       "source_url": "https://www.xtool.com/products.json?limit=250",
