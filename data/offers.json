@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T15:06:27Z",
+  "generated_at": "2026-12-12T09:35:01Z",
   "meta": {
     "brand": "DealVolt",
     "tagline": "Real prices and real promo entries for home appliance and consumer electronics brands",
@@ -1651,6 +1651,19 @@
       "source_kind": "products_json"
     },
     {
+      "id": "xtool-material-glitter-htv-heat-transfer-vinyl-roll-with-c1-auto-setting-5184265",
+      "brand_slug": "xtool",
+      "brand_name": "xTool",
+      "title": "Glitter HTV Heat Transfer Vinyl Roll with C1 Auto Setting - White",
+      "url": "https://www.xtool.com/products/material-glitter-htv-heat-transfer-vinyl-roll-with-c1-auto-setting",
+      "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/xtool-selected-adhesive-removal-film-100m-01_66e52fa1-e13b-44e3-8d47-0f436d9d78b2.png?v=1796989423",
+      "price": 11.99,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://www.xtool.com/products.json?limit=250",
+      "source_kind": "products_json"
+    },
+    {
       "id": "xtool-material-vintage-airship-lamp-pack-with-free-design-file-51844068180207",
       "brand_slug": "xtool",
       "brand_name": "xTool",
@@ -1771,7 +1784,7 @@
       "id": "xtool-xtool-o1-omni-printer-printhead-50981567070447",
       "brand_slug": "xtool",
       "brand_name": "xTool",
-      "title": "xTool O1 Omni Printer Printhead - 01 UV",
+      "title": "xTool O1 Omni Printer Printhead Kit - 01 UV",
       "url": "https://www.xtool.com/products/xtool-o1-omni-printer-printhead",
       "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/mk-a-o1omniprinter_us_pc_37_12188-42656.webp?v=1791644658",
       "price": 399.0,
@@ -1787,19 +1800,6 @@
       "title": "Twine Gnome Ornament Pack with Free Design File - Christmas Colored Twine (3pcs)",
       "url": "https://www.xtool.com/products/material-twine-gnome-ornament-pack-with-free-design-file",
       "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/ChristmasCountdownDecorationPack_a844da85-3679-4451-a3ef-a26c23869177.png?v=1796799802",
-      "price": 8.99,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://www.xtool.com/products.json?limit=250",
-      "source_kind": "products_json"
-    },
-    {
-      "id": "xtool-material-fringed-gnome-figure-pack-with-free-design-file-51813704958191",
-      "brand_slug": "xtool",
-      "brand_name": "xTool",
-      "title": "Fringed Gnome Figure Pack with Free Design File - Christmas Colored Twine (3pcs)",
-      "url": "https://www.xtool.com/products/material-fringed-gnome-figure-pack-with-free-design-file",
-      "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/ChristmasCountdownDecorationPack_5da2c348-e0a6-4fce-8a88-f5dad0978849.png?v=1796799659",
       "price": 8.99,
       "currency": "USD",
       "availability": "InStock",
