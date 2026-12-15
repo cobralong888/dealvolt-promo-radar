@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T14:04:52Z",
+  "generated_at": "2026-12-15T13:56:51Z",
   "meta": {
     "brand": "DealVolt",
     "tagline": "Real prices and real promo entries for home appliance and consumer electronics brands",
@@ -521,21 +521,6 @@
       "discount_pct": 40
     },
     {
-      "id": "xtool-1-8-pastel-acrylic-sheet-3pcs-43874867970287",
-      "brand_slug": "xtool",
-      "brand_name": "xTool",
-      "title": "1/8\" Pastel Acrylic Sheet (3pcs) - Blush Pink",
-      "url": "https://www.xtool.com/products/1-8-pastel-acrylic-sheet-3pcs",
-      "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/products/xtool_acrylic_plexiglass_sheet_nude_pink_laser_cutting.webp?v=1778839791",
-      "price": 19.49,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://www.xtool.com/products.json?limit=250",
-      "source_kind": "products_json",
-      "compare_at": 29.99,
-      "discount_pct": 35
-    },
-    {
       "id": "momcozy-momcozy-seamless-sleep-bra-wireless-stretchy-soft-44761777012934",
       "brand_slug": "momcozy",
       "brand_name": "Momcozy",
@@ -746,6 +731,21 @@
       "discount_pct": 22
     },
     {
+      "id": "xtool-xtoolcare-for-xtool-c1-color-cutter-51502452965615",
+      "brand_slug": "xtool",
+      "brand_name": "xTool",
+      "title": "xToolCare for C1 Color Cutter - 1-Year Plan",
+      "url": "https://www.xtool.com/products/xtoolcare-for-xtool-c1-color-cutter",
+      "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/1c67c551-f83c-4263-b425-fdf245779ca4.webp?v=1794137952",
+      "price": 31.0,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://www.xtool.com/products.json?limit=250",
+      "source_kind": "products_json",
+      "compare_at": 39.0,
+      "discount_pct": 21
+    },
+    {
       "id": "ringconn-ringconn-gen-2-air-48494897266996",
       "brand_slug": "ringconn",
       "brand_name": "RingConn",
@@ -807,6 +807,71 @@
     }
   ],
   "products": [
+    {
+      "id": "momcozy-momcozy-laceease-fleur-seamless-underpants-gift-50007056253126",
+      "brand_slug": "momcozy",
+      "brand_name": "Momcozy",
+      "title": "Momcozy LaceEase Fleur Seamless Underpants - Gift - Default Title",
+      "url": "https://momcozy.com/products/momcozy-laceease-fleur-seamless-underpants-gift",
+      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/US002-_-2360-1600.jpg?v=1797325090",
+      "price": 9.99,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://momcozy.com/products.json?limit=250",
+      "source_kind": "products_json"
+    },
+    {
+      "id": "momcozy-momcozy-laceease-diamond-seamless-underpants-free-50007049863366",
+      "brand_slug": "momcozy",
+      "brand_name": "Momcozy",
+      "title": "Momcozy LaceEase Diamond Seamless Underpants - Gift - Default Title",
+      "url": "https://momcozy.com/products/momcozy-laceease-diamond-seamless-underpants-free",
+      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/US001-_-2360-1600.jpg?v=1797325017",
+      "price": 9.99,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://momcozy.com/products.json?limit=250",
+      "source_kind": "products_json"
+    },
+    {
+      "id": "momcozy-pump-clean-bundle-wellness-1-and-deepclean-baby-bottle-washerd8-30-desca",
+      "brand_slug": "momcozy",
+      "brand_name": "Momcozy",
+      "title": "Pump & Clean Bundle: Wellness 1 and DeepClean Baby Bottle Washer(D8) + 30 Descaling Tablets - Default Title",
+      "url": "https://momcozy.com/products/pump-clean-bundle-wellness-1-and-deepclean-baby-bottle-washerd8-30-descaling-tablets",
+      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/w1_D8.png?v=1797315306",
+      "price": 713.99,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://momcozy.com/products.json?limit=250",
+      "source_kind": "products_json"
+    },
+    {
+      "id": "momcozy-baby-care-bundle-baby-monitor-bm04-smart-sound-machine-easy-swaddle-wrap",
+      "brand_slug": "momcozy",
+      "brand_name": "Momcozy",
+      "title": "Baby-Care Bundle: Baby Monitor BM04 & Smart Sound Machine & Easy Swaddle Wrap - Serenity",
+      "url": "https://momcozy.com/products/baby-care-bundle-baby-monitor-bm04-smart-sound-machine-easy-swaddle-wrap",
+      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/bm04_APP.png?v=1797306090",
+      "price": 268.99,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://momcozy.com/products.json?limit=250",
+      "source_kind": "products_json"
+    },
+    {
+      "id": "momcozy-feeding-bundle-m5-smart-and-120-breastmilk-storage-bags-and-bottle-warme",
+      "brand_slug": "momcozy",
+      "brand_name": "Momcozy",
+      "title": "Feeding Bundle: M5 Smart and 120 Breastmilk Storage Bags and Bottle Warmer - Cozy Red",
+      "url": "https://momcozy.com/products/feeding-bundle-m5-smart-and-120-breastmilk-storage-bags-and-bottle-warmer",
+      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/M5S_MW05-F.png?v=1797304868",
+      "price": 298.99,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://momcozy.com/products.json?limit=250",
+      "source_kind": "products_json"
+    },
     {
       "id": "momcozy-momcozy-lactation-cookies-2-pack-trial-49928361771206",
       "brand_slug": "momcozy",
@@ -893,71 +958,6 @@
       "url": "https://momcozy.com/products/momcozy-portable-stroller-fan-copy",
       "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/82dfff8e3769971242459ed7d5e5e9cb.png?v=1779354383",
       "price": 29.99,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://momcozy.com/products.json?limit=250",
-      "source_kind": "products_json"
-    },
-    {
-      "id": "momcozy-jelly-strip-seamless-push-up-nursing-bra-oyster-pink-member-stock-1-4977",
-      "brand_slug": "momcozy",
-      "brand_name": "Momcozy",
-      "title": "Jelly Strip - Seamless Push up Nursing Bra - Oyster Pink (Member-Stock: 1) - L",
-      "url": "https://momcozy.com/products/jelly-strip-seamless-push-up-nursing-bra-oyster-pink-member-stock-1",
-      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/products/1_6c7e044b-083a-4448-be09-806f0d8973e6.jpg?v=1753781040",
-      "price": 39.99,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://momcozy.com/products.json?limit=250",
-      "source_kind": "products_json"
-    },
-    {
-      "id": "momcozy-momcozy-nursing-cover-soft-breathable-multi-use-privacy-poncho-member-st",
-      "brand_slug": "momcozy",
-      "brand_name": "Momcozy",
-      "title": "Momcozy Nursing Cover - Soft, Breathable, Multi-Use Privacy Poncho - grey",
-      "url": "https://momcozy.com/products/momcozy-nursing-cover-soft-breathable-multi-use-privacy-poncho-member-stock-1",
-      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/5b5d7e6f0b6af79a38820f09d6390e49.jpg?v=1762308147",
-      "price": 49.99,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://momcozy.com/products.json?limit=250",
-      "source_kind": "products_json"
-    },
-    {
-      "id": "momcozy-momcozy-laceease-fleur-seamless-nursing-bra-49764842242246",
-      "brand_slug": "momcozy",
-      "brand_name": "Momcozy",
-      "title": "Momcozy LaceEase Fleur Seamless Nursing Bra - Pearl Beige / S (34B/34C/34D)",
-      "url": "https://momcozy.com/products/momcozy-laceease-fleur-seamless-nursing-bra",
-      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/1200_1498_2x_00c2fa21-a8cf-4dc4-818c-f1a3e84bad89.webp?v=1796199029",
-      "price": 49.99,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://momcozy.com/products.json?limit=250",
-      "source_kind": "products_json"
-    },
-    {
-      "id": "momcozy-1080p-full-hd-camera-for-video-baby-monitor-bm03-44300514361542",
-      "brand_slug": "momcozy",
-      "brand_name": "Momcozy",
-      "title": "Camera for Baby Monitor BM03(Not Compatible with BM03 Black) - US/CA",
-      "url": "https://momcozy.com/products/1080p-full-hd-camera-for-video-baby-monitor-bm03",
-      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/DTC-BM03_camera.jpg?v=1779352048",
-      "price": 79.99,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://momcozy.com/products.json?limit=250",
-      "source_kind": "products_json"
-    },
-    {
-      "id": "momcozy-1080p-full-hd-camera-for-video-baby-monitor-42602273439942",
-      "brand_slug": "momcozy",
-      "brand_name": "Momcozy",
-      "title": "1080p Full HD Camera for Video Baby Monitor BM01 - Default Title",
-      "url": "https://momcozy.com/products/1080p-full-hd-camera-for-video-baby-monitor",
-      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/12741b1ac0481635e2d1fa50e9cc4e99_9d49265d-615c-432f-9b8a-b9742632faa1.jpg?v=1779354690",
-      "price": 79.99,
       "currency": "USD",
       "availability": "InStock",
       "source_url": "https://momcozy.com/products.json?limit=250",
@@ -1297,7 +1297,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0504/7094/4954/files/5_ccdecce1-4b4e-41ee-a236-d137bd892b7d.png?v=1716188925",
       "price": 99.99,
       "currency": "USD",
-      "availability": "https://schema.org/InStock",
+      "availability": "https://schema.org/SoldOut",
       "source_url": "https://www.eufy.com/products/t8413121",
       "source_kind": "sitemap_products"
     },
@@ -1622,7 +1622,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0082/3666/2902/files/2_Saros-10R-1.jpg?v=1757937015",
       "price": 39.99,
       "currency": "USD",
-      "availability": "OutOfStock",
+      "availability": "InStock",
       "source_url": "https://us.roborock.com/products.json?limit=250",
       "source_kind": "products_json"
     },
@@ -1640,19 +1640,6 @@
       "source_kind": "products_json"
     },
     {
-      "id": "roborock-roborock-qrevo-s-pro-robot-vacuum-43252617969782",
-      "brand_slug": "roborock",
-      "brand_name": "Roborock",
-      "title": "Roborock Qrevo S Pro Robot Vacuum and Mop - 18,500 Pa Suction & Multifunctional Dock - Black",
-      "url": "https://us.roborock.com/products/roborock-qrevo-s-pro-robot-vacuum",
-      "image": "https://cdn.shopify.com/s/files/1/0082/3666/2902/files/Roborock_Qrevo_Edge_2_Robot_Vacuum.jpg?v=1776825130",
-      "price": 699.99,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://us.roborock.com/products.json?limit=250",
-      "source_kind": "products_json"
-    },
-    {
       "id": "roborock-roborock-3-packs-disposable-dust-bags-for-h60-hub-ultra-and-h60-hub-pro",
       "brand_slug": "roborock",
       "brand_name": "Roborock",
@@ -1660,6 +1647,19 @@
       "url": "https://us.roborock.com/products/roborock-3-packs-disposable-dust-bags-for-h60-hub-ultra-and-h60-hub-pro-cordless-vacuum-cleaner-with-auto-empty-dock-stick-vacuum-cleaner-for-home-and-pet-hair-anti-tangle-brush-led-dust-detection",
       "image": "https://cdn.shopify.com/s/files/1/0082/3666/2902/files/3L.jpg?v=1776327958",
       "price": 12.99,
+      "currency": "USD",
+      "availability": "OutOfStock",
+      "source_url": "https://us.roborock.com/products.json?limit=250",
+      "source_kind": "products_json"
+    },
+    {
+      "id": "roborock-roborock-3-packs-disposable-dust-bags-for-h60-hub-ultra-and-h60-hub-pro",
+      "brand_slug": "roborock",
+      "brand_name": "Roborock",
+      "title": "Roborock 12 Packs Disposable Dust Bags for H60 Hub Ultra and H60 Hub Pro Cordless Vacuum Cleaner - Default Title",
+      "url": "https://us.roborock.com/products/roborock-3-packs-disposable-dust-bags-for-h60-hub-ultra-and-h60-hub-pro-cordless-vacuum-cleaner-copy",
+      "image": "https://cdn.shopify.com/s/files/1/0082/3666/2902/files/61Rjvr4FSVL._AC_SL1500.jpg?v=1776235910",
+      "price": 49.99,
       "currency": "USD",
       "availability": "OutOfStock",
       "source_url": "https://us.roborock.com/products.json?limit=250",
