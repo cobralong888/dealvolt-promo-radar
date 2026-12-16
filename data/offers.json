@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T13:56:51Z",
+  "generated_at": "2026-12-16T08:34:10Z",
   "meta": {
     "brand": "DealVolt",
     "tagline": "Real prices and real promo entries for home appliance and consumer electronics brands",
@@ -1666,6 +1666,19 @@
       "source_kind": "products_json"
     },
     {
+      "id": "xtool-refurbished-xtool-f1-lite-fast-and-portable-laser-engraver-51930496401647",
+      "brand_slug": "xtool",
+      "brand_name": "xTool",
+      "title": "[Refurbished] xTool F1 Lite Fast and Portable Laser Engraver Standalone - Default Title",
+      "url": "https://www.xtool.com/products/refurbished-xtool-f1-lite-fast-and-portable-laser-engraver",
+      "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/mk-baidituyingyong_ca_pc_f1-whitebackground_7671-173.webp?v=1797390445",
+      "price": 480.0,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://www.xtool.com/products.json?limit=250",
+      "source_kind": "products_json"
+    },
+    {
       "id": "xtool-filters-for-safetypro-ap2-mini-51928142807279",
       "brand_slug": "xtool",
       "brand_name": "xTool",
@@ -1803,19 +1816,6 @@
       "url": "https://www.xtool.com/products/material-permanent-vinyl-roll",
       "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/xtool-selected-adhesive-removal-film-100m-01_c3b08539-e715-45c0-a1ef-19147ee423c3.png?v=1796982668",
       "price": 18.99,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://www.xtool.com/products.json?limit=250",
-      "source_kind": "products_json"
-    },
-    {
-      "id": "xtool-xtool-o1-omni-printer-printhead-50981567070447",
-      "brand_slug": "xtool",
-      "brand_name": "xTool",
-      "title": "xTool O1 Omni Printer Printhead Kit - 01 UV",
-      "url": "https://www.xtool.com/products/xtool-o1-omni-printer-printhead",
-      "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/mk-a-o1omniprinter_us_pc_37_12188-42656.webp?v=1791644658",
-      "price": 399.0,
       "currency": "USD",
       "availability": "InStock",
       "source_url": "https://www.xtool.com/products.json?limit=250",
