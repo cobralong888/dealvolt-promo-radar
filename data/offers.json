@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:59:35Z",
+  "generated_at": "2026-12-19T05:12:45Z",
   "meta": {
     "brand": "DealVolt",
     "tagline": "Real prices and real promo entries for home appliance and consumer electronics brands",
@@ -634,7 +634,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/clay-poker-chip-35pcs-01.webp?v=1787924625",
       "price": 11.19,
       "currency": "USD",
-      "availability": "InStock",
+      "availability": "OutOfStock",
       "source_url": "https://www.xtool.com/products.json?limit=250",
       "source_kind": "products_json",
       "compare_at": 15.99,
