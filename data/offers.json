@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T05:00:25Z",
+  "generated_at": "2026-12-20T12:16:43Z",
   "meta": {
     "brand": "DealVolt",
     "tagline": "Real prices and real promo entries for home appliance and consumer electronics brands",
@@ -165,8 +165,8 @@
           "label": "Student Discount Program"
         }
       ],
-      "deal_count": 4,
-      "product_count": 4
+      "deal_count": 2,
+      "product_count": 6
     },
     {
       "slug": "cozyla",
@@ -759,36 +759,6 @@
       "source_kind": "products_json",
       "compare_at": 199.0,
       "discount_pct": 15
-    },
-    {
-      "id": "ringconn-ringconn-gen-3-gift-card-49025780515124",
-      "brand_slug": "ringconn",
-      "brand_name": "RingConn",
-      "title": "RingConn Gen 3 Gift Card - Default Title",
-      "url": "https://ringconn.com/products/ringconn-gen-3-gift-card",
-      "image": "https://cdn.shopify.com/s/files/1/0850/1769/0420/files/RingConn_Gen_3_Gift_Card_264a5623-9b78-4805-b5ed-3dd6fbb11fa6.webp?v=1795663592",
-      "price": 329.0,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://ringconn.com/products.json?limit=250",
-      "source_kind": "products_json",
-      "compare_at": 369.0,
-      "discount_pct": 11
-    },
-    {
-      "id": "ringconn-ringconn-gen-3-49061926502708",
-      "brand_slug": "ringconn",
-      "brand_name": "RingConn",
-      "title": "RingConn Gen 3 - Future Silver / 6",
-      "url": "https://ringconn.com/products/ringconn-gen-3",
-      "image": "https://cdn.shopify.com/s/files/1/0850/1769/0420/files/4a_adbf22ab-187c-42db-af96-d84983e7bb60.webp?v=1780302453",
-      "price": 309.0,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://ringconn.com/products.json?limit=250",
-      "source_kind": "products_json",
-      "compare_at": 349.0,
-      "discount_pct": 11
     },
     {
       "id": "cozyla-open-box-cozyla-calendar-67613351837945",
@@ -1842,6 +1812,32 @@
       "url": "https://ringconn.com/products/ringconn-gen-3-charging-case",
       "image": "https://cdn.shopify.com/s/files/1/0850/1769/0420/files/RingConn_Gen_3_Charging_Case-1.webp?v=1792468960",
       "price": 79.0,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://ringconn.com/products.json?limit=250",
+      "source_kind": "products_json"
+    },
+    {
+      "id": "ringconn-ringconn-gen-3-gift-card-49025780515124",
+      "brand_slug": "ringconn",
+      "brand_name": "RingConn",
+      "title": "RingConn Gen 3 Gift Card - Default Title",
+      "url": "https://ringconn.com/products/ringconn-gen-3-gift-card",
+      "image": "https://cdn.shopify.com/s/files/1/0850/1769/0420/files/RingConn_Gen_3_Gift_Card_264a5623-9b78-4805-b5ed-3dd6fbb11fa6.webp?v=1795663592",
+      "price": 369.0,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://ringconn.com/products.json?limit=250",
+      "source_kind": "products_json"
+    },
+    {
+      "id": "ringconn-ringconn-gen-3-49061926502708",
+      "brand_slug": "ringconn",
+      "brand_name": "RingConn",
+      "title": "RingConn Gen 3 - Future Silver / 6",
+      "url": "https://ringconn.com/products/ringconn-gen-3",
+      "image": "https://cdn.shopify.com/s/files/1/0850/1769/0420/files/4a_adbf22ab-187c-42db-af96-d84983e7bb60.webp?v=1780302453",
+      "price": 349.0,
       "currency": "USD",
       "availability": "InStock",
       "source_url": "https://ringconn.com/products.json?limit=250",
