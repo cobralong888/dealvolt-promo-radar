@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T05:40:49Z",
+  "generated_at": "2026-12-21T15:21:32Z",
   "meta": {
     "brand": "DealVolt",
     "tagline": "Real prices and real promo entries for home appliance and consumer electronics brands",
@@ -165,8 +165,8 @@
           "label": "Student Discount Program"
         }
       ],
-      "deal_count": 2,
-      "product_count": 6
+      "deal_count": 3,
+      "product_count": 5
     },
     {
       "slug": "cozyla",
@@ -190,6 +190,21 @@
     }
   ],
   "deals": [
+    {
+      "id": "roborock-roborock-soft-roller-brush-for-dyad-air-42180982079606",
+      "brand_slug": "roborock",
+      "brand_name": "Roborock",
+      "title": "Roborock Soft Roller Brush for Dyad Air - Default Title",
+      "url": "https://us.roborock.com/products/roborock-soft-roller-brush-for-dyad-air",
+      "image": "https://cdn.shopify.com/s/files/1/0082/3666/2902/files/Dyad_Air_538287cc-c620-4f22-86b8-61b54466bbf7.jpg?v=1757936080",
+      "price": 5.99,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://us.roborock.com/products.json?limit=250",
+      "source_kind": "products_json",
+      "compare_at": 39.99,
+      "discount_pct": 85
+    },
     {
       "id": "roborock-roborock-dyad-air-wet-and-dry-vacuum-cleaner-40252369207414",
       "brand_slug": "roborock",
@@ -341,6 +356,21 @@
       "discount_pct": 60
     },
     {
+      "id": "roborock-roborock-saros-z70-42153743188086",
+      "brand_slug": "roborock",
+      "brand_name": "Roborock",
+      "title": "Roborock Saros Z70 Robot Vacuum with OmniGrip™ Mechanical Arm - Black",
+      "url": "https://us.roborock.com/products/roborock-saros-z70",
+      "image": "https://cdn.shopify.com/s/files/1/0082/3666/2902/files/Z70_B_Set_ffd70f58-2474-48d6-bc96-642049b0ba2a.jpg?v=1757914634",
+      "price": 1099.99,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://us.roborock.com/products.json?limit=250",
+      "source_kind": "products_json",
+      "compare_at": 2599.99,
+      "discount_pct": 58
+    },
+    {
       "id": "momcozy-momcozy-seamless-tummy-shapewear-panties-postpartum-daily-dress-44782073",
       "brand_slug": "momcozy",
       "brand_name": "Momcozy",
@@ -354,36 +384,6 @@
       "source_kind": "products_json",
       "compare_at": 45.29,
       "discount_pct": 58
-    },
-    {
-      "id": "roborock-roborock-h60-hub-pro-42535966867574",
-      "brand_slug": "roborock",
-      "brand_name": "Roborock",
-      "title": "Roborock H60 Hub Pro Cordless Stick Vacuum Cleaner - Default Title",
-      "url": "https://us.roborock.com/products/roborock-h60-hub-pro",
-      "image": "https://cdn.shopify.com/s/files/1/0082/3666/2902/files/20251020-133820.jpg?v=1760938733",
-      "price": 149.99,
-      "currency": "USD",
-      "availability": "OutOfStock",
-      "source_url": "https://us.roborock.com/products.json?limit=250",
-      "source_kind": "products_json",
-      "compare_at": 349.99,
-      "discount_pct": 57
-    },
-    {
-      "id": "roborock-roborock-q8-max-plus-robot-vacuum-and-mop-with-auto-empty-dock-40137601",
-      "brand_slug": "roborock",
-      "brand_name": "Roborock",
-      "title": "Roborock Q8 Max+ Robot Vacuum and Mop with Auto-Empty Dock - Black",
-      "url": "https://us.roborock.com/products/roborock-q8-max-plus-robot-vacuum-and-mop-with-auto-empty-dock",
-      "image": "https://cdn.shopify.com/s/files/1/0082/3666/2902/files/1_b65b83c8-3d82-48bd-9bfc-bd0fa38fedb9.jpg?v=1725032492",
-      "price": 359.99,
-      "currency": "USD",
-      "availability": "OutOfStock",
-      "source_url": "https://us.roborock.com/products.json?limit=250",
-      "source_kind": "products_json",
-      "compare_at": 819.99,
-      "discount_pct": 56
     },
     {
       "id": "xtool-xtool-apparel-printer-plus-cmyk-4-color-ink-set-51520325484783",
@@ -506,21 +506,6 @@
       "discount_pct": 40
     },
     {
-      "id": "momcozy-momcozy-6-in-1-fast-baby-bottle-warmer-43177428779206",
-      "brand_slug": "momcozy",
-      "brand_name": "Momcozy",
-      "title": "6-in-1 Fast Baby Bottle Warmer - Warmer",
-      "url": "https://momcozy.com/products/momcozy-6-in-1-fast-baby-bottle-warmer",
-      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/1_456709c1-0f65-4444-b75d-629f4c04f945.jpg?v=1779352551",
-      "price": 39.99,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://momcozy.com/products.json?limit=250",
-      "source_kind": "products_json",
-      "compare_at": 59.99,
-      "discount_pct": 33
-    },
-    {
       "id": "momcozy-momcozy-seamless-sleep-bra-wireless-stretchy-soft-44761777012934",
       "brand_slug": "momcozy",
       "brand_name": "Momcozy",
@@ -611,36 +596,6 @@
       "discount_pct": 30
     },
     {
-      "id": "xtool-material-round-metal-fridge-magnet-10pcs-50581870837999",
-      "brand_slug": "xtool",
-      "brand_name": "xTool",
-      "title": "Round Metal Fridge Magnet (10pcs) - Assorted Color",
-      "url": "https://www.xtool.com/products/material-round-metal-fridge-magnet-10pcs",
-      "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/assorted-color-round-metal-fridge-magnet-10pcs-01.webp?v=1788746210",
-      "price": 17.49,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://www.xtool.com/products.json?limit=250",
-      "source_kind": "products_json",
-      "compare_at": 24.99,
-      "discount_pct": 30
-    },
-    {
-      "id": "xtool-material-clay-poker-chip-35pcs-50580470989039",
-      "brand_slug": "xtool",
-      "brand_name": "xTool",
-      "title": "Clay Poker Chip (35pcs) - Default Title",
-      "url": "https://www.xtool.com/products/material-clay-poker-chip-35pcs",
-      "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/clay-poker-chip-35pcs-01.webp?v=1787924625",
-      "price": 11.19,
-      "currency": "USD",
-      "availability": "OutOfStock",
-      "source_url": "https://www.xtool.com/products.json?limit=250",
-      "source_kind": "products_json",
-      "compare_at": 15.99,
-      "discount_pct": 30
-    },
-    {
       "id": "xtool-free-gift-bundle-3-15-chamfered-rectangular-k9-crystal-with-free-crystal-b",
       "brand_slug": "xtool",
       "brand_name": "xTool",
@@ -701,21 +656,6 @@
       "discount_pct": 25
     },
     {
-      "id": "momcozy-momcozy-fast-bottle-sterilizer-and-dryer-42954644357318",
-      "brand_slug": "momcozy",
-      "brand_name": "Momcozy",
-      "title": "Momcozy 3 Layers Fast Bottle Sterilizer and Dryer - Default Title",
-      "url": "https://momcozy.com/products/momcozy-fast-bottle-sterilizer-and-dryer",
-      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/1.1_deaebac7-b2f0-4209-b7e8-5e761a9bf1c2.jpg?v=1718259650",
-      "price": 89.99,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://momcozy.com/products.json?limit=250",
-      "source_kind": "products_json",
-      "compare_at": 119.99,
-      "discount_pct": 25
-    },
-    {
       "id": "momcozy-momcozy-airmesh-busty-nursing-bra-busty-cotton-nursing-bras-bundle-49881",
       "brand_slug": "momcozy",
       "brand_name": "Momcozy",
@@ -746,19 +686,94 @@
       "discount_pct": 24
     },
     {
-      "id": "ringconn-ringconn-gen-2-air-48494897266996",
+      "id": "momcozy-momcozy-smart-wearable-baby-thermometer-signal-booster-set-4695122283744",
+      "brand_slug": "momcozy",
+      "brand_name": "Momcozy",
+      "title": "Momcozy Smart Wearable Baby Thermometer & Signal Booster Set - Default Title",
+      "url": "https://momcozy.com/products/momcozy-smart-wearable-baby-thermometer-signal-booster-set",
+      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/T31_1440x1920_a6e56f7f-356b-4634-aefa-80ab391d17fd.jpg?v=1794381913",
+      "price": 53.99,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://momcozy.com/products.json?limit=250",
+      "source_kind": "products_json",
+      "compare_at": 69.98,
+      "discount_pct": 23
+    },
+    {
+      "id": "momcozy-momcozy-breastfeeding-essentials-newmom-caregiftset-48264642691270",
+      "brand_slug": "momcozy",
+      "brand_name": "Momcozy",
+      "title": "Momcozy Baby Registry Gift Box for New Moms (15-Piece) | Self-Care & Lactation Relief - Default Title",
+      "url": "https://momcozy.com/products/momcozy-breastfeeding-essentials-newmom-caregiftset",
+      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/1_3888fd11-cbbb-440e-afa4-389596f8abd7.webp?v=1795244986",
+      "price": 69.99,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://momcozy.com/products.json?limit=250",
+      "source_kind": "products_json",
+      "compare_at": 89.99,
+      "discount_pct": 22
+    },
+    {
+      "id": "xtool-free-gift-bundle-3-1-k9-crystal-ball-with-free-led-display-stands-51057385",
+      "brand_slug": "xtool",
+      "brand_name": "xTool",
+      "title": "[Free Gift Bundle] 3.1\" K9 Crystal Ball with Free LED Display Stands - 3 Balls and 2 Free Stands",
+      "url": "https://www.xtool.com/products/free-gift-bundle-3-1-k9-crystal-ball-with-free-led-display-stands",
+      "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/mk-shangjiatu_fuzhuxinghaocai_biaojipenwu_nairejiaodai_mulayoudeng__us_pc_shoutu_4721-7262.webp?v=1792047916",
+      "price": 64.99,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://www.xtool.com/products.json?limit=250",
+      "source_kind": "products_json",
+      "compare_at": 82.99,
+      "discount_pct": 22
+    },
+    {
+      "id": "xtool-xtoolcare-for-xtool-c1-color-cutter-51502452965615",
+      "brand_slug": "xtool",
+      "brand_name": "xTool",
+      "title": "xToolCare for C1 Color Cutter - 1-Year Plan",
+      "url": "https://www.xtool.com/products/xtoolcare-for-xtool-c1-color-cutter",
+      "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/1c67c551-f83c-4263-b425-fdf245779ca4.webp?v=1794137952",
+      "price": 31.0,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://www.xtool.com/products.json?limit=250",
+      "source_kind": "products_json",
+      "compare_at": 39.0,
+      "discount_pct": 21
+    },
+    {
+      "id": "ringconn-ringconn-gen-3-gift-card-49025780515124",
       "brand_slug": "ringconn",
       "brand_name": "RingConn",
-      "title": "RingConn Gen 2 Air - Dune Gold / 6",
-      "url": "https://ringconn.com/products/ringconn-gen-2-air",
-      "image": "https://cdn.shopify.com/s/files/1/0850/1769/0420/files/ringconn_gen_2_air_3.png?v=1780302382",
-      "price": 169.0,
+      "title": "RingConn Gen 3 Gift Card - Default Title",
+      "url": "https://ringconn.com/products/ringconn-gen-3-gift-card",
+      "image": "https://cdn.shopify.com/s/files/1/0850/1769/0420/files/RingConn_Gen_3_Gift_Card_264a5623-9b78-4805-b5ed-3dd6fbb11fa6.webp?v=1795663592",
+      "price": 329.0,
       "currency": "USD",
       "availability": "InStock",
       "source_url": "https://ringconn.com/products.json?limit=250",
       "source_kind": "products_json",
-      "compare_at": 199.0,
-      "discount_pct": 15
+      "compare_at": 369.0,
+      "discount_pct": 11
+    },
+    {
+      "id": "ringconn-ringconn-gen-3-49061926502708",
+      "brand_slug": "ringconn",
+      "brand_name": "RingConn",
+      "title": "RingConn Gen 3 - Future Silver / 6",
+      "url": "https://ringconn.com/products/ringconn-gen-3",
+      "image": "https://cdn.shopify.com/s/files/1/0850/1769/0420/files/4a_adbf22ab-187c-42db-af96-d84983e7bb60.webp?v=1780302453",
+      "price": 309.0,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://ringconn.com/products.json?limit=250",
+      "source_kind": "products_json",
+      "compare_at": 349.0,
+      "discount_pct": 11
     },
     {
       "id": "cozyla-open-box-cozyla-calendar-67613351837945",
@@ -778,13 +793,26 @@
   ],
   "products": [
     {
-      "id": "momcozy-momcozy-wellness-warm-replacement-pack-50282065756358",
+      "id": "momcozy-momcozy-sunflower-lecithin-care-breast-cream-50006963912902",
       "brand_slug": "momcozy",
       "brand_name": "Momcozy",
-      "title": "Momcozy  Wellness Warm& Replacement Pack - Default Title",
-      "url": "https://momcozy.com/products/momcozy-wellness-warm-replacement-pack",
-      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/WW_61736012-19bf-4652-98c9-6e254713278f.png?v=1797818746",
-      "price": 359.98,
+      "title": "Momcozy Sunflower Lecithin Care Breast Cream - 3.53 Oz",
+      "url": "https://momcozy.com/products/momcozy-sunflower-lecithin-care-breast-cream",
+      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/Breast_Cream_1.webp?v=1797582251",
+      "price": 44.99,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://momcozy.com/products.json?limit=250",
+      "source_kind": "products_json"
+    },
+    {
+      "id": "momcozy-momcozy-sunflower-lecithin-care-breast-massage-oil-49902921154758",
+      "brand_slug": "momcozy",
+      "brand_name": "Momcozy",
+      "title": "Momcozy Sunflower Lecithin Care Breast Massage Oil - 60 ml",
+      "url": "https://momcozy.com/products/momcozy-sunflower-lecithin-care-breast-massage-oil",
+      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/Breast_Massage_Oil_1.webp?v=1797576179",
+      "price": 39.99,
       "currency": "USD",
       "availability": "InStock",
       "source_url": "https://momcozy.com/products.json?limit=250",
@@ -915,19 +943,6 @@
       "url": "https://momcozy.com/products/momcozy-oxford-fabric-tote-bag",
       "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/ece20b07-0183-4429-8fd1-9b719000471a.jpg?v=1795679047",
       "price": 26.99,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://momcozy.com/products.json?limit=250",
-      "source_kind": "products_json"
-    },
-    {
-      "id": "momcozy-wellness-warm-breast-pump-replacement-parts-49734226051270",
-      "brand_slug": "momcozy",
-      "brand_name": "Momcozy",
-      "title": "Wellness Warm Breast Pump Replacement - 24mm Set (Includes All Parts)*1",
-      "url": "https://momcozy.com/products/wellness-warm-breast-pump-replacement-parts",
-      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/2_130f54db-1082-46cc-a80d-64e520a216a5.png?v=1795851865",
-      "price": 89.99,
       "currency": "USD",
       "availability": "InStock",
       "source_url": "https://momcozy.com/products.json?limit=250",
@@ -1280,7 +1295,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0504/7094/4954/products/T2904031.jpg?v=1611313396",
       "price": 8.99,
       "currency": "USD",
-      "availability": "https://schema.org/InStock",
+      "availability": "https://schema.org/SoldOut",
       "source_url": "https://www.eufy.com/products/t2904031",
       "source_kind": "sitemap_products"
     },
@@ -1493,6 +1508,19 @@
       "source_kind": "products_json"
     },
     {
+      "id": "roborock-roborock-f25-ultra-steam-gen-2-48953785483382",
+      "brand_slug": "roborock",
+      "brand_name": "Roborock",
+      "title": "Roborock F25 Ultra Steam Gen 2 – Steam Wet-Dry Vacuum with Turbo Steam & Robotic Arm - Default Title",
+      "url": "https://us.roborock.com/products/roborock-f25-ultra-steam-gen-2",
+      "image": "https://cdn.shopify.com/s/files/1/0082/3666/2902/files/01_46be15e3-36bf-4062-8716-445637e7cacb.jpg?v=1791443701",
+      "price": 799.99,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://us.roborock.com/products.json?limit=250",
+      "source_kind": "products_json"
+    },
+    {
       "id": "roborock-roborock-accessories-pack-for-saros-10-42226657362038",
       "brand_slug": "roborock",
       "brand_name": "Roborock",
@@ -1502,19 +1530,6 @@
       "price": 99.0,
       "currency": "USD",
       "availability": "OutOfStock",
-      "source_url": "https://us.roborock.com/products.json?limit=250",
-      "source_kind": "products_json"
-    },
-    {
-      "id": "roborock-roborock-saros-20-flow-44181001338998",
-      "brand_slug": "roborock",
-      "brand_name": "Roborock",
-      "title": "Roborock Saros 20 Flow - SpiraFlow™ 2.0 Pressurized Self-Cleaning System - Default Title",
-      "url": "https://us.roborock.com/products/roborock-saros-20-flow",
-      "image": "https://cdn.shopify.com/s/files/1/0082/3666/2902/files/Set_Beryl_S_B.png?v=1790045685",
-      "price": 1699.99,
-      "currency": "USD",
-      "availability": "InStock",
       "source_url": "https://us.roborock.com/products.json?limit=250",
       "source_kind": "products_json"
     },
@@ -1633,6 +1648,32 @@
       "currency": "USD",
       "availability": "OutOfStock",
       "source_url": "https://us.roborock.com/products.json?limit=250",
+      "source_kind": "products_json"
+    },
+    {
+      "id": "xtool-filters-for-safetypro-ap2-52083338674415",
+      "brand_slug": "xtool",
+      "brand_name": "xTool",
+      "title": "Filters for SafetyPro™ AP2 - Pre-Filter",
+      "url": "https://www.xtool.com/products/filters-for-safetypro™-ap2",
+      "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/SKU1-Pre-filter.png?v=1729233076",
+      "price": 20.0,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://www.xtool.com/products.json?limit=250",
+      "source_kind": "products_json"
+    },
+    {
+      "id": "xtool-adjustable-magnetic-phone-tablet-holder-52078272970991",
+      "brand_slug": "xtool",
+      "brand_name": "xTool",
+      "title": "Adjustable Magnetic Phone & Tablet Holder - Default Title",
+      "url": "https://www.xtool.com/products/adjustable-magnetic-phone-tablet-holder",
+      "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/Adjustable-Magnetic-Phone_Tablet-Holder-Cool-Gadget-1677466761_821x.progressive_93198413-6468-436f-a5f2-1210f314db5d.jpg?v=1797833402",
+      "price": 79.99,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://www.xtool.com/products.json?limit=250",
       "source_kind": "products_json"
     },
     {
@@ -1766,32 +1807,6 @@
       "source_kind": "products_json"
     },
     {
-      "id": "xtool-material-vintage-airship-lamp-pack-with-free-design-file-51844068180207",
-      "brand_slug": "xtool",
-      "brand_name": "xTool",
-      "title": "Vintage Airship Lamp Pack with Free Design File - E26 Brass Twisted Cord Pendant Light Socket",
-      "url": "https://www.xtool.com/products/material-vintage-airship-lamp-pack-with-free-design-file",
-      "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/VintageAirshipLampPack.png?v=1796991619",
-      "price": 8.99,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://www.xtool.com/products.json?limit=250",
-      "source_kind": "products_json"
-    },
-    {
-      "id": "xtool-material-pelican-unicycle-paper-rack-pack-with-free-design-file-5184393216",
-      "brand_slug": "xtool",
-      "brand_name": "xTool",
-      "title": "Pelican Unicycle Paper Rack Pack with Free Design File - Rotating Bearing Kit (10pcs)",
-      "url": "https://www.xtool.com/products/material-pelican-unicycle-paper-rack-pack-with-free-design-file",
-      "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/PelicanUnicyclePaperRackPack.png?v=1796991260",
-      "price": 8.99,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://www.xtool.com/products.json?limit=250",
-      "source_kind": "products_json"
-    },
-    {
       "id": "ringconn-the-one-ring-49358754251060",
       "brand_slug": "ringconn",
       "brand_name": "RingConn",
@@ -1818,32 +1833,6 @@
       "source_kind": "products_json"
     },
     {
-      "id": "ringconn-ringconn-gen-3-gift-card-49025780515124",
-      "brand_slug": "ringconn",
-      "brand_name": "RingConn",
-      "title": "RingConn Gen 3 Gift Card - Default Title",
-      "url": "https://ringconn.com/products/ringconn-gen-3-gift-card",
-      "image": "https://cdn.shopify.com/s/files/1/0850/1769/0420/files/RingConn_Gen_3_Gift_Card_264a5623-9b78-4805-b5ed-3dd6fbb11fa6.webp?v=1795663592",
-      "price": 369.0,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://ringconn.com/products.json?limit=250",
-      "source_kind": "products_json"
-    },
-    {
-      "id": "ringconn-ringconn-gen-3-49061926502708",
-      "brand_slug": "ringconn",
-      "brand_name": "RingConn",
-      "title": "RingConn Gen 3 - Future Silver / 6",
-      "url": "https://ringconn.com/products/ringconn-gen-3",
-      "image": "https://cdn.shopify.com/s/files/1/0850/1769/0420/files/4a_adbf22ab-187c-42db-af96-d84983e7bb60.webp?v=1780302453",
-      "price": 349.0,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://ringconn.com/products.json?limit=250",
-      "source_kind": "products_json"
-    },
-    {
       "id": "ringconn-ring-protector-colors-48518342017332",
       "brand_slug": "ringconn",
       "brand_name": "RingConn",
@@ -1853,6 +1842,19 @@
       "price": 12.9,
       "currency": "USD",
       "availability": "OutOfStock",
+      "source_url": "https://ringconn.com/products.json?limit=250",
+      "source_kind": "products_json"
+    },
+    {
+      "id": "ringconn-ringconn-gen-2-air-48494897266996",
+      "brand_slug": "ringconn",
+      "brand_name": "RingConn",
+      "title": "RingConn Gen 2 Air - Dune Gold / 6",
+      "url": "https://ringconn.com/products/ringconn-gen-2-air",
+      "image": "https://cdn.shopify.com/s/files/1/0850/1769/0420/files/ringconn_gen_2_air_3.png?v=1780302382",
+      "price": 199.0,
+      "currency": "USD",
+      "availability": "InStock",
       "source_url": "https://ringconn.com/products.json?limit=250",
       "source_kind": "products_json"
     },
@@ -1867,19 +1869,6 @@
       "currency": "USD",
       "availability": "InStock",
       "source_url": "https://ringconn.com/products.json?limit=250",
-      "source_kind": "products_json"
-    },
-    {
-      "id": "cozyla-24-cozyla-calendar-digital-calendar-46226574672121",
-      "brand_slug": "cozyla",
-      "brand_name": "Cozyla",
-      "title": "24\" Calendar Plus 2 - 24\" / White & 1080P FHD / Device + 30-Day Free Trial Membership",
-      "url": "https://www.cozyla.com/products/24-cozyla-calendar-digital-calendar",
-      "image": "https://cdn.shopify.com/s/files/1/0657/4958/2073/files/24calplus2Mainmb_aa9df4ad-ecd0-48a2-b6bd-d7e92358df9e.webp?v=1790241730",
-      "price": 699.99,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://www.cozyla.com/products.json?limit=250",
       "source_kind": "products_json"
     },
     {
@@ -2020,6 +2009,19 @@
       "url": "https://www.cozyla.com/products/calendar-max-go",
       "image": "https://cdn.shopify.com/s/files/1/0657/4958/2073/files/Calendar_Max_Go_01.jpg?v=1772787654",
       "price": 2499.99,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://www.cozyla.com/products.json?limit=250",
+      "source_kind": "products_json"
+    },
+    {
+      "id": "cozyla-full-motion-wall-mount-extension-arm-rotate-tilt-swivel-44763209138425",
+      "brand_slug": "cozyla",
+      "brand_name": "Cozyla",
+      "title": "Full Motion Wall Mount with Extension Arm - White",
+      "url": "https://www.cozyla.com/products/full-motion-wall-mount-extension-arm-rotate-tilt-swivel",
+      "image": "https://cdn.shopify.com/s/files/1/0657/4958/2073/files/cozylacalendarkitchentvbathroomtvwallmount3.jpg?v=1763981089",
+      "price": 49.99,
       "currency": "USD",
       "availability": "InStock",
       "source_url": "https://www.cozyla.com/products.json?limit=250",
