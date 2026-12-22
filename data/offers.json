@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T00:36:06Z",
+  "generated_at": "2026-12-22T14:00:38Z",
   "meta": {
     "brand": "DealVolt",
     "tagline": "Real prices and real promo entries for home appliance and consumer electronics brands",
@@ -536,21 +536,6 @@
       "discount_pct": 30
     },
     {
-      "id": "momcozy-momcozy-wellness-warm-wearable-breast-pump-48665767542982",
-      "brand_slug": "momcozy",
-      "brand_name": "Momcozy",
-      "title": "Momcozy Wellness Warm Wearable Breast Pump-360° Full-Surface Warmth - Default Title",
-      "url": "https://momcozy.com/products/momcozy-wellness-warm-wearable-breast-pump",
-      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/Product_01-_icon_a4efd5a1-aaa7-4082-a987-c3e6f9113e89.webp?v=1795763425",
-      "price": 189.99,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://momcozy.com/products.json?limit=250",
-      "source_kind": "products_json",
-      "compare_at": 269.99,
-      "discount_pct": 30
-    },
-    {
       "id": "momcozy-6-in-1-fast-baby-bottle-warmer-and-120-count-breastmilk-storage-bags-441",
       "brand_slug": "momcozy",
       "brand_name": "Momcozy",
@@ -701,21 +686,6 @@
       "discount_pct": 23
     },
     {
-      "id": "momcozy-momcozy-breastfeeding-essentials-newmom-caregiftset-48264642691270",
-      "brand_slug": "momcozy",
-      "brand_name": "Momcozy",
-      "title": "Momcozy Baby Registry Gift Box for New Moms (15-Piece) | Self-Care & Lactation Relief - Default Title",
-      "url": "https://momcozy.com/products/momcozy-breastfeeding-essentials-newmom-caregiftset",
-      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/1_3888fd11-cbbb-440e-afa4-389596f8abd7.webp?v=1795244986",
-      "price": 69.99,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://momcozy.com/products.json?limit=250",
-      "source_kind": "products_json",
-      "compare_at": 89.99,
-      "discount_pct": 22
-    },
-    {
       "id": "xtool-free-gift-bundle-3-1-k9-crystal-ball-with-free-led-display-stands-51057385",
       "brand_slug": "xtool",
       "brand_name": "xTool",
@@ -744,6 +714,36 @@
       "source_kind": "products_json",
       "compare_at": 39.0,
       "discount_pct": 21
+    },
+    {
+      "id": "momcozy-everyday-baby-cleanup-bundle-bottle-washer-and-diaper-pail-and-washing-b",
+      "brand_slug": "momcozy",
+      "brand_name": "Momcozy",
+      "title": "Everyday Baby Cleanup Bundle: Bottle Washer and Diaper Pail and Washing Block - Default Title",
+      "url": "https://momcozy.com/products/everyday-baby-cleanup-bundle-bottle-washer-and-diaper-pail-and-washing-block",
+      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/bs03_733da5ec-01bd-4f48-8d42-45012daac01f.png?v=1793949048",
+      "price": 327.97,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://momcozy.com/products.json?limit=250",
+      "source_kind": "products_json",
+      "compare_at": 409.97,
+      "discount_pct": 20
+    },
+    {
+      "id": "momcozy-momcozy-jelly-strip-seamless-nursing-bra-airmesh-chic-nursing-bra-bundle",
+      "brand_slug": "momcozy",
+      "brand_name": "Momcozy",
+      "title": "Momcozy Jelly Strip Seamless Nursing Bra & AirMesh Chic Nursing Bra Bundle - S / S",
+      "url": "https://momcozy.com/products/momcozy-jelly-strip-seamless-nursing-bra-airmesh-chic-nursing-bra-bundle",
+      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/YN46_FB096.png?v=1796987990",
+      "price": 79.98,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://momcozy.com/products.json?limit=250",
+      "source_kind": "products_json",
+      "compare_at": 99.98,
+      "discount_pct": 20
     },
     {
       "id": "ringconn-ringconn-gen-3-gift-card-49025780515124",
@@ -923,6 +923,19 @@
       "source_kind": "products_json"
     },
     {
+      "id": "momcozy-momcozy-wellness-warm-wearable-breast-pump-48665767542982",
+      "brand_slug": "momcozy",
+      "brand_name": "Momcozy",
+      "title": "Momcozy Wellness Warm Wearable Breast Pump-360° Full-Surface Warmth - Default Title",
+      "url": "https://momcozy.com/products/momcozy-wellness-warm-wearable-breast-pump",
+      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/Product_01-_icon_a4efd5a1-aaa7-4082-a987-c3e6f9113e89.webp?v=1795763425",
+      "price": 269.99,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://momcozy.com/products.json?limit=250",
+      "source_kind": "products_json"
+    },
+    {
       "id": "momcozy-momcozy-comfyclear-electric-nasal-aspirator-49770325737670",
       "brand_slug": "momcozy",
       "brand_name": "Momcozy",
@@ -930,19 +943,6 @@
       "url": "https://momcozy.com/products/momcozy-comfyclear-electric-nasal-aspirator",
       "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/BN09_d67ee653-8279-4b33-bf07-b42c325baf06.webp?v=1796723965",
       "price": 39.99,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://momcozy.com/products.json?limit=250",
-      "source_kind": "products_json"
-    },
-    {
-      "id": "momcozy-momcozy-oxford-fabric-tote-bag-44973696614598",
-      "brand_slug": "momcozy",
-      "brand_name": "Momcozy",
-      "title": "Momcozy Oxford Fabric Tote Bag（Not for sale） - Default Title",
-      "url": "https://momcozy.com/products/momcozy-oxford-fabric-tote-bag",
-      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/ece20b07-0183-4429-8fd1-9b719000471a.jpg?v=1795679047",
-      "price": 26.99,
       "currency": "USD",
       "availability": "InStock",
       "source_url": "https://momcozy.com/products.json?limit=250",
@@ -1651,6 +1651,19 @@
       "source_kind": "products_json"
     },
     {
+      "id": "xtool-material-pu-heat-transfer-vinyl-20pcs-52101327388911",
+      "brand_slug": "xtool",
+      "brand_name": "xTool",
+      "title": "PU Heat Transfer Vinyl with C1 Auto Setting (20pcs) - Default Title",
+      "url": "https://www.xtool.com/products/material-pu-heat-transfer-vinyl-20pcs",
+      "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/xtool-selected-adhesive-removal-film-100m-01_fc1302bb-c67e-409f-ab2d-5dea8735d390.png?v=1797932726",
+      "price": 19.99,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://www.xtool.com/products.json?limit=250",
+      "source_kind": "products_json"
+    },
+    {
       "id": "xtool-filters-for-safetypro-ap2-52083338674415",
       "brand_slug": "xtool",
       "brand_name": "xTool",
@@ -1788,19 +1801,6 @@
       "url": "https://www.xtool.com/products/filters-for-safetypro™-ap2-mini",
       "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/filter-element-1.jpg?v=1797235883",
       "price": 49.0,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://www.xtool.com/products.json?limit=250",
-      "source_kind": "products_json"
-    },
-    {
-      "id": "xtool-material-glitter-htv-heat-transfer-vinyl-roll-with-c1-auto-setting-5184265",
-      "brand_slug": "xtool",
-      "brand_name": "xTool",
-      "title": "Glitter HTV Heat Transfer Vinyl Roll with C1 Auto Setting - White",
-      "url": "https://www.xtool.com/products/material-glitter-htv-heat-transfer-vinyl-roll-with-c1-auto-setting",
-      "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/xtool-selected-adhesive-removal-film-100m-01_66e52fa1-e13b-44e3-8d47-0f436d9d78b2.png?v=1796989423",
-      "price": 11.99,
       "currency": "USD",
       "availability": "InStock",
       "source_url": "https://www.xtool.com/products.json?limit=250",
