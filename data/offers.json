@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T06:04:45Z",
+  "generated_at": "2026-12-24T13:53:48Z",
   "meta": {
     "brand": "DealVolt",
     "tagline": "Real prices and real promo entries for home appliance and consumer electronics brands",
@@ -349,7 +349,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0082/3666/2902/files/Qrevo_Pro_W.png?v=1789886884",
       "price": 399.99,
       "currency": "USD",
-      "availability": "InStock",
+      "availability": "OutOfStock",
       "source_url": "https://us.roborock.com/products.json?limit=250",
       "source_kind": "products_json",
       "compare_at": 999.99,
@@ -521,21 +521,6 @@
       "discount_pct": 33
     },
     {
-      "id": "momcozy-momcozy-tuckgo-carbon-fiber-travel-stroller-45960795160774",
-      "brand_slug": "momcozy",
-      "brand_name": "Momcozy",
-      "title": "Momcozy Tuckgo Carbon Fiber Travel Stroller - Default Title",
-      "url": "https://momcozy.com/products/momcozy-tuckgo-carbon-fiber-travel-stroller",
-      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/tuckgo-carbon-fiber_1.png?v=1795169622",
-      "price": 209.99,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://momcozy.com/products.json?limit=250",
-      "source_kind": "products_json",
-      "compare_at": 299.99,
-      "discount_pct": 30
-    },
-    {
       "id": "momcozy-6-in-1-fast-baby-bottle-warmer-and-120-count-breastmilk-storage-bags-441",
       "brand_slug": "momcozy",
       "brand_name": "Momcozy",
@@ -626,6 +611,36 @@
       "discount_pct": 26
     },
     {
+      "id": "xtool-today-at-7pm-xtool-metalfab-800w-welder-test-noidex-50780584411375",
+      "brand_slug": "xtool",
+      "brand_name": "xTool",
+      "title": "Lightning Deal | xTool MetalFab 1200W Welder + Cutter - Default Title",
+      "url": "https://www.xtool.com/products/today-at-7pm-xtool-metalfab-800w-welder-test-noidex",
+      "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/ChatGPT_Image_Oct_30_2026_11_22_31_AM-2.png?v=1793330585",
+      "price": 11999.0,
+      "currency": "USD",
+      "availability": "OutOfStock",
+      "source_url": "https://www.xtool.com/products.json?limit=250",
+      "source_kind": "products_json",
+      "compare_at": 15999.0,
+      "discount_pct": 25
+    },
+    {
+      "id": "xtool-f2-ultra-mopa-uv-ultimate-business-duo-test-noidex-50916416749807",
+      "brand_slug": "xtool",
+      "brand_name": "xTool",
+      "title": "Lightning Deal | xTool F2 Ultra (Dual) + F2 Ultra UV Productive Duo - Default Title",
+      "url": "https://www.xtool.com/products/f2-ultra-mopa-uv-ultimate-business-duo-test-noidex",
+      "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/mk-baidituyingyong_us_pc_us-f2ultra_f2ultrauvduo_7670-283_e6a67af3-fcd3-456d-9bb5-bc8c2229e6da.webp?v=1779421364",
+      "price": 7874.0,
+      "currency": "USD",
+      "availability": "OutOfStock",
+      "source_url": "https://www.xtool.com/products.json?limit=250",
+      "source_kind": "products_json",
+      "compare_at": 10499.0,
+      "discount_pct": 25
+    },
+    {
       "id": "ringconn-ringconn-gen-2-48162847129908",
       "brand_slug": "ringconn",
       "brand_name": "RingConn",
@@ -686,36 +701,6 @@
       "discount_pct": 23
     },
     {
-      "id": "xtool-free-gift-bundle-3-1-k9-crystal-ball-with-free-led-display-stands-51057385",
-      "brand_slug": "xtool",
-      "brand_name": "xTool",
-      "title": "[Free Gift Bundle] 3.1\" K9 Crystal Ball with Free LED Display Stands - 3 Balls and 2 Free Stands",
-      "url": "https://www.xtool.com/products/free-gift-bundle-3-1-k9-crystal-ball-with-free-led-display-stands",
-      "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/mk-shangjiatu_fuzhuxinghaocai_biaojipenwu_nairejiaodai_mulayoudeng__us_pc_shoutu_4721-7262.webp?v=1792047916",
-      "price": 64.99,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://www.xtool.com/products.json?limit=250",
-      "source_kind": "products_json",
-      "compare_at": 82.99,
-      "discount_pct": 22
-    },
-    {
-      "id": "xtool-xtoolcare-for-xtool-c1-color-cutter-51502452965615",
-      "brand_slug": "xtool",
-      "brand_name": "xTool",
-      "title": "xToolCare for C1 Color Cutter - 1-Year Plan",
-      "url": "https://www.xtool.com/products/xtoolcare-for-xtool-c1-color-cutter",
-      "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/1c67c551-f83c-4263-b425-fdf245779ca4.webp?v=1794137952",
-      "price": 31.0,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://www.xtool.com/products.json?limit=250",
-      "source_kind": "products_json",
-      "compare_at": 39.0,
-      "discount_pct": 21
-    },
-    {
       "id": "momcozy-everyday-baby-cleanup-bundle-bottle-washer-and-diaper-pail-and-washing-b",
       "brand_slug": "momcozy",
       "brand_name": "Momcozy",
@@ -728,6 +713,21 @@
       "source_url": "https://momcozy.com/products.json?limit=250",
       "source_kind": "products_json",
       "compare_at": 409.97,
+      "discount_pct": 20
+    },
+    {
+      "id": "momcozy-momcozy-planet-cat-diaper-pail-48636209201350",
+      "brand_slug": "momcozy",
+      "brand_name": "Momcozy",
+      "title": "Momcozy Triple-Seal Diaper Pail (Planet Cat Special-Edition) - Planet Cat Pail",
+      "url": "https://momcozy.com/products/momcozy-planet-cat-diaper-pail",
+      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/1_a624760a-f740-4a92-9e08-bced93949ff5.jpg?v=1793963637",
+      "price": 79.99,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://momcozy.com/products.json?limit=250",
+      "source_kind": "products_json",
+      "compare_at": 99.99,
       "discount_pct": 20
     },
     {
@@ -1651,6 +1651,19 @@
       "source_kind": "products_json"
     },
     {
+      "id": "xtool-material-black-plastic-picture-frame-52031661113583",
+      "brand_slug": "xtool",
+      "brand_name": "xTool",
+      "title": "Black Plastic Picture Frame - Default Title",
+      "url": "https://www.xtool.com/products/material-black-plastic-picture-frame",
+      "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/xtool-selected-adhesive-removal-film-100m-01_e6250391-28c2-4f04-8bed-5dd87160031a.png?v=1797575214",
+      "price": 7.99,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://www.xtool.com/products.json?limit=250",
+      "source_kind": "products_json"
+    },
+    {
       "id": "xtool-material-pu-heat-transfer-vinyl-20pcs-52101327388911",
       "brand_slug": "xtool",
       "brand_name": "xTool",
@@ -1788,19 +1801,6 @@
       "url": "https://www.xtool.com/products/refurbished-xtool-f1-lite-fast-and-portable-laser-engraver",
       "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/mk-baidituyingyong_ca_pc_f1-whitebackground_7671-173.webp?v=1797390445",
       "price": 480.0,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://www.xtool.com/products.json?limit=250",
-      "source_kind": "products_json"
-    },
-    {
-      "id": "xtool-filters-for-safetypro-ap2-mini-51928142807279",
-      "brand_slug": "xtool",
-      "brand_name": "xTool",
-      "title": "Filters for SafetyPro™ AP2 Mini - Medium Efficiency Filter",
-      "url": "https://www.xtool.com/products/filters-for-safetypro™-ap2-mini",
-      "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/filter-element-1.jpg?v=1797235883",
-      "price": 49.0,
       "currency": "USD",
       "availability": "InStock",
       "source_url": "https://www.xtool.com/products.json?limit=250",
