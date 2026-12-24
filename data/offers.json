@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:53:48Z",
+  "generated_at": "2026-12-24T22:55:16Z",
   "meta": {
     "brand": "DealVolt",
     "tagline": "Real prices and real promo entries for home appliance and consumer electronics brands",
@@ -1282,7 +1282,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0504/7094/4954/files/5_ccdecce1-4b4e-41ee-a236-d137bd892b7d.png?v=1716188925",
       "price": 99.99,
       "currency": "USD",
-      "availability": "https://schema.org/SoldOut",
+      "availability": "https://schema.org/InStock",
       "source_url": "https://www.eufy.com/products/t8413121",
       "source_kind": "sitemap_products"
     },
