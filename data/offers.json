@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T22:56:47Z",
+  "generated_at": "2026-12-24T06:04:45Z",
   "meta": {
     "brand": "DealVolt",
     "tagline": "Real prices and real promo entries for home appliance and consumer electronics brands",
@@ -793,6 +793,19 @@
   ],
   "products": [
     {
+      "id": "momcozy-momcozy-triple-seal-diaper-pail-cream-50515240222918",
+      "brand_slug": "momcozy",
+      "brand_name": "Momcozy",
+      "title": "Momcozy Triple-Seal Diaper Pail (Beige) - Default Title",
+      "url": "https://momcozy.com/products/momcozy-triple-seal-diaper-pail-cream",
+      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/Gemini_Generated_Image_04c0b7927163b01b.png?v=1798078980",
+      "price": 89.99,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://momcozy.com/products.json?limit=250",
+      "source_kind": "products_json"
+    },
+    {
       "id": "momcozy-momcozy-sunflower-lecithin-care-breast-cream-50006963912902",
       "brand_slug": "momcozy",
       "brand_name": "Momcozy",
@@ -930,19 +943,6 @@
       "url": "https://momcozy.com/products/momcozy-wellness-warm-wearable-breast-pump",
       "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/Product_01-_icon_a4efd5a1-aaa7-4082-a987-c3e6f9113e89.webp?v=1795763425",
       "price": 269.99,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://momcozy.com/products.json?limit=250",
-      "source_kind": "products_json"
-    },
-    {
-      "id": "momcozy-momcozy-comfyclear-electric-nasal-aspirator-49770325737670",
-      "brand_slug": "momcozy",
-      "brand_name": "Momcozy",
-      "title": "Momcozy ComfyClear™ Electric Nasal Aspirator(BN09) - Default Title",
-      "url": "https://momcozy.com/products/momcozy-comfyclear-electric-nasal-aspirator",
-      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/BN09_d67ee653-8279-4b33-bf07-b42c325baf06.webp?v=1796723965",
-      "price": 39.99,
       "currency": "USD",
       "availability": "InStock",
       "source_url": "https://momcozy.com/products.json?limit=250",
