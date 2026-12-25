@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:55:16Z",
+  "generated_at": "2026-12-25T06:00:04Z",
   "meta": {
     "brand": "DealVolt",
     "tagline": "Real prices and real promo entries for home appliance and consumer electronics brands",
@@ -619,25 +619,10 @@
       "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/ChatGPT_Image_Oct_30_2026_11_22_31_AM-2.png?v=1793330585",
       "price": 11999.0,
       "currency": "USD",
-      "availability": "OutOfStock",
+      "availability": "InStock",
       "source_url": "https://www.xtool.com/products.json?limit=250",
       "source_kind": "products_json",
       "compare_at": 15999.0,
-      "discount_pct": 25
-    },
-    {
-      "id": "xtool-f2-ultra-mopa-uv-ultimate-business-duo-test-noidex-50916416749807",
-      "brand_slug": "xtool",
-      "brand_name": "xTool",
-      "title": "Lightning Deal | xTool F2 Ultra (Dual) + F2 Ultra UV Productive Duo - Default Title",
-      "url": "https://www.xtool.com/products/f2-ultra-mopa-uv-ultimate-business-duo-test-noidex",
-      "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/mk-baidituyingyong_us_pc_us-f2ultra_f2ultrauvduo_7670-283_e6a67af3-fcd3-456d-9bb5-bc8c2229e6da.webp?v=1779421364",
-      "price": 7874.0,
-      "currency": "USD",
-      "availability": "OutOfStock",
-      "source_url": "https://www.xtool.com/products.json?limit=250",
-      "source_kind": "products_json",
-      "compare_at": 10499.0,
       "discount_pct": 25
     },
     {
@@ -699,6 +684,21 @@
       "source_kind": "products_json",
       "compare_at": 69.98,
       "discount_pct": 23
+    },
+    {
+      "id": "xtool-free-gift-bundle-3-1-k9-crystal-ball-with-free-led-display-stands-51057385",
+      "brand_slug": "xtool",
+      "brand_name": "xTool",
+      "title": "[Free Gift Bundle] 3.1\" K9 Crystal Ball with Free LED Display Stands - 3 Balls and 2 Free Stands",
+      "url": "https://www.xtool.com/products/free-gift-bundle-3-1-k9-crystal-ball-with-free-led-display-stands",
+      "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/mk-shangjiatu_fuzhuxinghaocai_biaojipenwu_nairejiaodai_mulayoudeng__us_pc_shoutu_4721-7262.webp?v=1792047916",
+      "price": 64.99,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://www.xtool.com/products.json?limit=250",
+      "source_kind": "products_json",
+      "compare_at": 82.99,
+      "discount_pct": 22
     },
     {
       "id": "momcozy-everyday-baby-cleanup-bundle-bottle-washer-and-diaper-pail-and-washing-b",
