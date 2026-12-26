@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T05:53:20Z",
+  "generated_at": "2026-12-26T13:03:05Z",
   "meta": {
     "brand": "DealVolt",
     "tagline": "Real prices and real promo entries for home appliance and consumer electronics brands",
@@ -165,8 +165,8 @@
           "label": "Student Discount Program"
         }
       ],
-      "deal_count": 3,
-      "product_count": 5
+      "deal_count": 2,
+      "product_count": 6
     },
     {
       "slug": "cozyla",
@@ -686,18 +686,18 @@
       "discount_pct": 25
     },
     {
-      "id": "ringconn-ringconn-gen-2-48162847129908",
-      "brand_slug": "ringconn",
-      "brand_name": "RingConn",
-      "title": "RingConn Gen 2 - Royal Gold / 6",
-      "url": "https://ringconn.com/products/ringconn-gen-2",
-      "image": "https://cdn.shopify.com/s/files/1/0850/1769/0420/files/RingConn_Smart_Ring_Gen_2-Royal_Gold.png?v=1780302336",
-      "price": 224.25,
+      "id": "momcozy-momcozy-cozybreath-baby-air-purifier-and-replacement-filter-486111144183",
+      "brand_slug": "momcozy",
+      "brand_name": "Momcozy",
+      "title": "Momcozy CozyBreath Baby Air Purifier and Replacement Filter - Default Title",
+      "url": "https://momcozy.com/products/momcozy-cozybreath-baby-air-purifier-and-replacement-filter",
+      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/16-AP01_7d4bfb83-8a12-4527-b7cb-1c2414a55260.png?v=1793788466",
+      "price": 94.48,
       "currency": "USD",
       "availability": "InStock",
-      "source_url": "https://ringconn.com/products.json?limit=250",
+      "source_url": "https://momcozy.com/products.json?limit=250",
       "source_kind": "products_json",
-      "compare_at": 299.0,
+      "compare_at": 125.98,
       "discount_pct": 25
     },
     {
@@ -716,34 +716,19 @@
       "discount_pct": 25
     },
     {
-      "id": "momcozy-momcozy-smart-wearable-baby-thermometer-signal-booster-set-4695122283744",
+      "id": "momcozy-momcozy-breezyclear-2-in-1-spray-suction-electric-nasal-aspirator-and-re",
       "brand_slug": "momcozy",
       "brand_name": "Momcozy",
-      "title": "Momcozy Smart Wearable Baby Thermometer & Signal Booster Set - Default Title",
-      "url": "https://momcozy.com/products/momcozy-smart-wearable-baby-thermometer-signal-booster-set",
-      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/T31_1440x1920_a6e56f7f-356b-4634-aefa-80ab391d17fd.jpg?v=1794381913",
-      "price": 53.99,
+      "title": "Momcozy BreezyClear™ 2-in-1 Spray & Suction Electric Nasal Aspirator and Replacement Heads - Default Title",
+      "url": "https://momcozy.com/products/momcozy-breezyclear-2-in-1-spray-suction-electric-nasal-aspirator-and-replacement-heads",
+      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/17-bn07.png?v=1793786768",
+      "price": 44.98,
       "currency": "USD",
       "availability": "InStock",
       "source_url": "https://momcozy.com/products.json?limit=250",
       "source_kind": "products_json",
-      "compare_at": 69.98,
-      "discount_pct": 23
-    },
-    {
-      "id": "momcozy-momcozy-jelly-strip-seamless-nursing-bra-airmesh-chic-nursing-bra-bundle",
-      "brand_slug": "momcozy",
-      "brand_name": "Momcozy",
-      "title": "Momcozy Jelly Strip Seamless Nursing Bra & AirMesh Chic Nursing Bra Bundle - S / S",
-      "url": "https://momcozy.com/products/momcozy-jelly-strip-seamless-nursing-bra-airmesh-chic-nursing-bra-bundle",
-      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/YN46_FB096.png?v=1796987990",
-      "price": 79.98,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://momcozy.com/products.json?limit=250",
-      "source_kind": "products_json",
-      "compare_at": 99.98,
-      "discount_pct": 20
+      "compare_at": 59.98,
+      "discount_pct": 25
     },
     {
       "id": "ringconn-ringconn-gen-3-gift-card-49025780515124",
@@ -871,19 +856,6 @@
       "source_kind": "products_json"
     },
     {
-      "id": "momcozy-baby-care-bundle-baby-monitor-bm04-smart-sound-machine-easy-swaddle-wrap",
-      "brand_slug": "momcozy",
-      "brand_name": "Momcozy",
-      "title": "Baby-Care Bundle: Baby Monitor BM04 & Smart Sound Machine & Easy Swaddle Wrap - Serenity",
-      "url": "https://momcozy.com/products/baby-care-bundle-baby-monitor-bm04-smart-sound-machine-easy-swaddle-wrap",
-      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/bm04_APP.png?v=1797306090",
-      "price": 268.99,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://momcozy.com/products.json?limit=250",
-      "source_kind": "products_json"
-    },
-    {
       "id": "momcozy-feeding-bundle-m5-smart-and-120-breastmilk-storage-bags-and-bottle-warme",
       "brand_slug": "momcozy",
       "brand_name": "Momcozy",
@@ -943,6 +915,19 @@
       "url": "https://momcozy.com/products/momcozy-wellness-warm-wearable-breast-pump",
       "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/Product_01-_icon_a4efd5a1-aaa7-4082-a987-c3e6f9113e89.webp?v=1795763425",
       "price": 269.99,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://momcozy.com/products.json?limit=250",
+      "source_kind": "products_json"
+    },
+    {
+      "id": "momcozy-momcozy-comfyclear-electric-nasal-aspirator-49770325737670",
+      "brand_slug": "momcozy",
+      "brand_name": "Momcozy",
+      "title": "Momcozy ComfyClear™ Electric Nasal Aspirator(BN09) - Default Title",
+      "url": "https://momcozy.com/products/momcozy-comfyclear-electric-nasal-aspirator",
+      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/BN09_d67ee653-8279-4b33-bf07-b42c325baf06.webp?v=1796723965",
+      "price": 39.99,
       "currency": "USD",
       "availability": "InStock",
       "source_url": "https://momcozy.com/products.json?limit=250",
@@ -1853,6 +1838,19 @@
       "url": "https://ringconn.com/products/ringconn-gen-2-air",
       "image": "https://cdn.shopify.com/s/files/1/0850/1769/0420/files/ringconn_gen_2_air_3.png?v=1780302382",
       "price": 199.0,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://ringconn.com/products.json?limit=250",
+      "source_kind": "products_json"
+    },
+    {
+      "id": "ringconn-ringconn-gen-2-48162847129908",
+      "brand_slug": "ringconn",
+      "brand_name": "RingConn",
+      "title": "RingConn Gen 2 - Royal Gold / 6",
+      "url": "https://ringconn.com/products/ringconn-gen-2",
+      "image": "https://cdn.shopify.com/s/files/1/0850/1769/0420/files/RingConn_Smart_Ring_Gen_2-Royal_Gold.png?v=1780302336",
+      "price": 299.0,
       "currency": "USD",
       "availability": "InStock",
       "source_url": "https://ringconn.com/products.json?limit=250",
