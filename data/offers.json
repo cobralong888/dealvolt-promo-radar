@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:28:40Z",
+  "generated_at": "2026-12-29T07:07:32Z",
   "meta": {
     "brand": "DealVolt",
     "tagline": "Real prices and real promo entries for home appliance and consumer electronics brands",
@@ -778,6 +778,19 @@
   ],
   "products": [
     {
+      "id": "momcozy-momcozy-gift-bag-48618158194886",
+      "brand_slug": "momcozy",
+      "brand_name": "Momcozy",
+      "title": "Free gift bag with every Postpartum Recovery Essentials kit purchase—limited quantities, ends Jan 4! - Default Title",
+      "url": "https://momcozy.com/products/momcozy-gift-bag",
+      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/20261105-153709.jpg?v=1793864298",
+      "price": 9.99,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://momcozy.com/products.json?limit=250",
+      "source_kind": "products_json"
+    },
+    {
       "id": "momcozy-momcozy-triple-seal-diaper-pail-cream-50515240222918",
       "brand_slug": "momcozy",
       "brand_name": "Momcozy",
@@ -902,19 +915,6 @@
       "url": "https://momcozy.com/products/momcozy-wellness-1-replacement-pack",
       "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/20261210-130705.png?v=1796879289",
       "price": 399.98,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://momcozy.com/products.json?limit=250",
-      "source_kind": "products_json"
-    },
-    {
-      "id": "momcozy-momcozy-wellness-warm-wearable-breast-pump-48665767542982",
-      "brand_slug": "momcozy",
-      "brand_name": "Momcozy",
-      "title": "Momcozy Wellness Warm Wearable Breast Pump-360° Full-Surface Warmth - Default Title",
-      "url": "https://momcozy.com/products/momcozy-wellness-warm-wearable-breast-pump",
-      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/Product_01-_icon_a4efd5a1-aaa7-4082-a987-c3e6f9113e89.webp?v=1795763425",
-      "price": 269.99,
       "currency": "USD",
       "availability": "InStock",
       "source_url": "https://momcozy.com/products.json?limit=250",
