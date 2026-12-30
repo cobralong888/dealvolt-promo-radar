@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:27:10Z",
+  "generated_at": "2026-12-30T23:42:30Z",
   "meta": {
     "brand": "DealVolt",
     "tagline": "Real prices and real promo entries for home appliance and consumer electronics brands",
@@ -898,7 +898,7 @@
       "id": "momcozy-momcozy-laceease-diamond-seamless-nursing-bra-49901839319238",
       "brand_slug": "momcozy",
       "brand_name": "Momcozy",
-      "title": "Momcozy LaceEase Diamond Seamless Nursing Bra - Cocoa brown / S (34B/34C/34D)",
+      "title": "Momcozy LaceEase Diamond Seamless Nursing Bra - Bra / Cocoa brown / S (34B/34C/34D)",
       "url": "https://momcozy.com/products/momcozy-laceease-diamond-seamless-nursing-bra",
       "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/1200_1498_3x_612fbe7d-44a0-47d5-851d-445c9c873c9f.webp?v=1796883789",
       "price": 49.99,
@@ -1636,6 +1636,19 @@
       "source_kind": "products_json"
     },
     {
+      "id": "xtool-material-3d-thick-heat-transfer-vinyl-roll-with-manual-setting-52007355941",
+      "brand_slug": "xtool",
+      "brand_name": "xTool",
+      "title": "3D Thick Heat Transfer Vinyl Roll with Manual Setting - White",
+      "url": "https://www.xtool.com/products/material-3d-thick-heat-transfer-vinyl-roll-with-manual-setting",
+      "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/12-12-assorted-colors-thick-glitter-permanent-vinyl-01-1_93d7669b-db8b-46b9-a764-f49077d42f1f.png?v=1797500165",
+      "price": 13.99,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://www.xtool.com/products.json?limit=250",
+      "source_kind": "products_json"
+    },
+    {
       "id": "xtool-material-black-plastic-picture-frame-52031661113583",
       "brand_slug": "xtool",
       "brand_name": "xTool",
@@ -1773,19 +1786,6 @@
       "url": "https://www.xtool.com/products/material-full-range-acrylic-sample-set-69pcs",
       "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/01_37e7b715-1eb2-4d29-8487-4b7d4fb88d79.jpg?v=1796194613",
       "price": 36.99,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://www.xtool.com/products.json?limit=250",
-      "source_kind": "products_json"
-    },
-    {
-      "id": "xtool-refurbished-xtool-f1-lite-fast-and-portable-laser-engraver-51930496401647",
-      "brand_slug": "xtool",
-      "brand_name": "xTool",
-      "title": "[Refurbished] xTool F1 Lite Fast and Portable Laser Engraver Standalone - Default Title",
-      "url": "https://www.xtool.com/products/refurbished-xtool-f1-lite-fast-and-portable-laser-engraver",
-      "image": "https://cdn.shopify.com/s/files/1/0467/7985/9095/files/mk-baidituyingyong_ca_pc_f1-whitebackground_7671-173.webp?v=1797390445",
-      "price": 480.0,
       "currency": "USD",
       "availability": "InStock",
       "source_url": "https://www.xtool.com/products.json?limit=250",
