@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:42:30Z",
+  "generated_at": "2026-12-31T06:21:47Z",
   "meta": {
     "brand": "DealVolt",
     "tagline": "Real prices and real promo entries for home appliance and consumer electronics brands",
@@ -1870,6 +1870,19 @@
       "source_kind": "products_json"
     },
     {
+      "id": "cozyla-calendar-tabletop-stand-68545456341241",
+      "brand_slug": "cozyla",
+      "brand_name": "Cozyla",
+      "title": "Calendar Tabletop Stand - Default Title",
+      "url": "https://www.cozyla.com/products/calendar-tabletop-stand",
+      "image": "https://cdn.shopify.com/s/files/1/0657/4958/2073/files/calendar_tabletop_stand_main.png?v=1798684440",
+      "price": 39.99,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://www.cozyla.com/products.json?limit=250",
+      "source_kind": "products_json"
+    },
+    {
       "id": "cozyla-calendar-plus-3-stylus-pen-67766227828985",
       "brand_slug": "cozyla",
       "brand_name": "Cozyla",
@@ -2007,19 +2020,6 @@
       "url": "https://www.cozyla.com/products/calendar-max-go",
       "image": "https://cdn.shopify.com/s/files/1/0657/4958/2073/files/Calendar_Max_Go_01.jpg?v=1772787654",
       "price": 2499.99,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://www.cozyla.com/products.json?limit=250",
-      "source_kind": "products_json"
-    },
-    {
-      "id": "cozyla-full-motion-wall-mount-extension-arm-rotate-tilt-swivel-44763209138425",
-      "brand_slug": "cozyla",
-      "brand_name": "Cozyla",
-      "title": "Full Motion Wall Mount with Extension Arm - White",
-      "url": "https://www.cozyla.com/products/full-motion-wall-mount-extension-arm-rotate-tilt-swivel",
-      "image": "https://cdn.shopify.com/s/files/1/0657/4958/2073/files/cozylacalendarkitchentvbathroomtvwallmount3.jpg?v=1763981089",
-      "price": 49.99,
       "currency": "USD",
       "availability": "InStock",
       "source_url": "https://www.cozyla.com/products.json?limit=250",
