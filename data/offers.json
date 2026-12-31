@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T06:21:47Z",
+  "generated_at": "2026-12-31T19:51:24Z",
   "meta": {
     "brand": "DealVolt",
     "tagline": "Real prices and real promo entries for home appliance and consumer electronics brands",
@@ -289,7 +289,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0082/3666/2902/files/Vivian_M_Set_189b08cc-1e62-49a5-85ce-bd989fd1cd2a.jpg?v=1757903453",
       "price": 599.99,
       "currency": "USD",
-      "availability": "InStock",
+      "availability": "OutOfStock",
       "source_url": "https://us.roborock.com/products.json?limit=250",
       "source_kind": "products_json",
       "compare_at": 1599.99,
@@ -778,6 +778,19 @@
   ],
   "products": [
     {
+      "id": "momcozy-s12-pro-breast-pump-replacement-parts-42670237909190",
+      "brand_slug": "momcozy",
+      "brand_name": "Momcozy",
+      "title": "S12 Pro Breast Pump Replacement Parts - Double-Sealed Flange 24mm*1",
+      "url": "https://momcozy.com/products/s12-pro-breast-pump-replacement-parts",
+      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/4_e3843508-206e-4047-ab6f-633eb3a53963.jpg?v=1779354653",
+      "price": 18.99,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://momcozy.com/products.json?limit=250",
+      "source_kind": "products_json"
+    },
+    {
       "id": "momcozy-momcozy-gift-bag-48618158194886",
       "brand_slug": "momcozy",
       "brand_name": "Momcozy",
@@ -915,19 +928,6 @@
       "url": "https://momcozy.com/products/momcozy-wellness-1-replacement-pack",
       "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/20261210-130705.png?v=1796879289",
       "price": 399.98,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://momcozy.com/products.json?limit=250",
-      "source_kind": "products_json"
-    },
-    {
-      "id": "momcozy-momcozy-comfyclear-electric-nasal-aspirator-49770325737670",
-      "brand_slug": "momcozy",
-      "brand_name": "Momcozy",
-      "title": "Momcozy ComfyClear™ Electric Nasal Aspirator(BN09) - Default Title",
-      "url": "https://momcozy.com/products/momcozy-comfyclear-electric-nasal-aspirator",
-      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/BN09_d67ee653-8279-4b33-bf07-b42c325baf06.webp?v=1796723965",
-      "price": 39.99,
       "currency": "USD",
       "availability": "InStock",
       "source_url": "https://momcozy.com/products.json?limit=250",
@@ -1623,15 +1623,15 @@
       "source_kind": "products_json"
     },
     {
-      "id": "roborock-roborock-qrevo-edge-2-robot-vacuum-43252620296310",
+      "id": "roborock-roborock-3-packs-disposable-dust-bags-for-h60-hub-ultra-and-h60-hub-pro",
       "brand_slug": "roborock",
       "brand_name": "Roborock",
-      "title": "Roborock Qrevo Edge 2 - 25,000 Pa HyperForce™  Suction & Dual Anti-Tangle System - Default Title",
-      "url": "https://us.roborock.com/products/roborock-qrevo-edge-2-robot-vacuum",
-      "image": "https://cdn.shopify.com/s/files/1/0082/3666/2902/files/Roborock_Qrevo_Edge_2.jpg?v=1776826094",
-      "price": 1299.99,
+      "title": "Roborock 3 Packs Disposable Dust Bags for H60 Hub Ultra and H60 Hub Pro Cordless Vacuum Cleaner - Default Title",
+      "url": "https://us.roborock.com/products/roborock-3-packs-disposable-dust-bags-for-h60-hub-ultra-and-h60-hub-pro-cordless-vacuum-cleaner-with-auto-empty-dock-stick-vacuum-cleaner-for-home-and-pet-hair-anti-tangle-brush-led-dust-detection",
+      "image": "https://cdn.shopify.com/s/files/1/0082/3666/2902/files/3L.jpg?v=1776327958",
+      "price": 12.99,
       "currency": "USD",
-      "availability": "InStock",
+      "availability": "OutOfStock",
       "source_url": "https://us.roborock.com/products.json?limit=250",
       "source_kind": "products_json"
     },
