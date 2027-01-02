@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T06:15:11Z",
+  "generated_at": "2027-01-02T13:49:45Z",
   "meta": {
     "brand": "DealVolt",
     "tagline": "Real prices and real promo entries for home appliance and consumer electronics brands",
@@ -897,6 +897,19 @@
       "source_kind": "products_json"
     },
     {
+      "id": "momcozy-baby-care-bundle-baby-monitor-bm04-smart-sound-machine-easy-swaddle-wrap",
+      "brand_slug": "momcozy",
+      "brand_name": "Momcozy",
+      "title": "Baby-Care Bundle: Baby Monitor BM04 & Smart Sound Machine & Easy Swaddle Wrap - Serenity",
+      "url": "https://momcozy.com/products/baby-care-bundle-baby-monitor-bm04-smart-sound-machine-easy-swaddle-wrap",
+      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/bm04_APP.png?v=1797306090",
+      "price": 268.99,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://momcozy.com/products.json?limit=250",
+      "source_kind": "products_json"
+    },
+    {
       "id": "momcozy-feeding-bundle-m5-smart-and-120-breastmilk-storage-bags-and-bottle-warme",
       "brand_slug": "momcozy",
       "brand_name": "Momcozy",
@@ -930,19 +943,6 @@
       "url": "https://momcozy.com/products/momcozy-laceease-diamond-seamless-nursing-bra",
       "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/1200_1498_3x_612fbe7d-44a0-47d5-851d-445c9c873c9f.webp?v=1796883789",
       "price": 49.99,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://momcozy.com/products.json?limit=250",
-      "source_kind": "products_json"
-    },
-    {
-      "id": "momcozy-momcozy-wellness-1-replacement-pack-49926569885894",
-      "brand_slug": "momcozy",
-      "brand_name": "Momcozy",
-      "title": "Momcozy  Wellness 1& Replacement Pack - Default Title",
-      "url": "https://momcozy.com/products/momcozy-wellness-1-replacement-pack",
-      "image": "https://cdn.shopify.com/s/files/1/0559/2321/2486/files/20261210-130705.png?v=1796879289",
-      "price": 399.98,
       "currency": "USD",
       "availability": "InStock",
       "source_url": "https://momcozy.com/products.json?limit=250",
