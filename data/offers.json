@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:52:24Z",
+  "generated_at": "2027-01-02T06:15:11Z",
   "meta": {
     "brand": "DealVolt",
     "tagline": "Real prices and real promo entries for home appliance and consumer electronics brands",
@@ -1638,15 +1638,15 @@
       "source_kind": "products_json"
     },
     {
-      "id": "roborock-roborock-3-packs-disposable-dust-bags-for-h60-hub-ultra-and-h60-hub-pro",
+      "id": "roborock-roborock-qrevo-edge-2-robot-vacuum-43252620296310",
       "brand_slug": "roborock",
       "brand_name": "Roborock",
-      "title": "Roborock 3 Packs Disposable Dust Bags for H60 Hub Ultra and H60 Hub Pro Cordless Vacuum Cleaner - Default Title",
-      "url": "https://us.roborock.com/products/roborock-3-packs-disposable-dust-bags-for-h60-hub-ultra-and-h60-hub-pro-cordless-vacuum-cleaner-with-auto-empty-dock-stick-vacuum-cleaner-for-home-and-pet-hair-anti-tangle-brush-led-dust-detection",
-      "image": "https://cdn.shopify.com/s/files/1/0082/3666/2902/files/3L.jpg?v=1776327958",
-      "price": 12.99,
+      "title": "Roborock Qrevo Edge 2 - 25,000 Pa HyperForce™  Suction & Dual Anti-Tangle System - Default Title",
+      "url": "https://us.roborock.com/products/roborock-qrevo-edge-2-robot-vacuum",
+      "image": "https://cdn.shopify.com/s/files/1/0082/3666/2902/files/Roborock_Qrevo_Edge_2.jpg?v=1776826094",
+      "price": 1299.99,
       "currency": "USD",
-      "availability": "OutOfStock",
+      "availability": "InStock",
       "source_url": "https://us.roborock.com/products.json?limit=250",
       "source_kind": "products_json"
     },
@@ -1872,19 +1872,6 @@
       "source_kind": "products_json"
     },
     {
-      "id": "cozyla-calendar-plus-3-go-48831440322809",
-      "brand_slug": "cozyla",
-      "brand_name": "Cozyla",
-      "title": "Calendar Plus 3 Go - 32\" / Save $30 with Membership",
-      "url": "https://www.cozyla.com/products/calendar-plus-3-go",
-      "image": "https://cdn.shopify.com/s/files/1/0657/4958/2073/files/plus_3_go_mb_main1.webp?v=1786968550",
-      "price": 1199.99,
-      "currency": "USD",
-      "availability": "InStock",
-      "source_url": "https://www.cozyla.com/products.json?limit=250",
-      "source_kind": "products_json"
-    },
-    {
       "id": "cozyla-calendar-tabletop-stand-68545456341241",
       "brand_slug": "cozyla",
       "brand_name": "Cozyla",
@@ -2022,6 +2009,19 @@
       "url": "https://www.cozyla.com/products/32-inch-portable-tv-large-tablet-stanbyme-smart-tv-kitchen-tv",
       "image": "https://cdn.shopify.com/s/files/1/0657/4958/2073/files/portabletvstanbyme_1.jpg?v=1749708762",
       "price": 1099.99,
+      "currency": "USD",
+      "availability": "InStock",
+      "source_url": "https://www.cozyla.com/products.json?limit=250",
+      "source_kind": "products_json"
+    },
+    {
+      "id": "cozyla-calendar-max-go-47407910387961",
+      "brand_slug": "cozyla",
+      "brand_name": "Cozyla",
+      "title": "55\" Calendar Max Go - 55\" / 4K UHD",
+      "url": "https://www.cozyla.com/products/calendar-max-go",
+      "image": "https://cdn.shopify.com/s/files/1/0657/4958/2073/files/Calendar_Max_Go_01.jpg?v=1772787654",
+      "price": 2499.99,
       "currency": "USD",
       "availability": "InStock",
       "source_url": "https://www.cozyla.com/products.json?limit=250",
